@@ -1,0 +1,108 @@
+{
+  "slug": "one-receipt-one-claim",
+  "revision": "a6a7f55296fbeba9d47ffe0def98b08add28fe01",
+  "start": "2026-12-25T10:40:54.233Z",
+  "node": "v25.9.0",
+  "packageLock": "d8cd8d8875c4558afcdd8941215857e1d1fb2a8fa44496abdd46d9813a8312e3",
+  "commands": [
+    {
+      "name": "npm ci --offline --ignore-scripts --no-fund --no-audit",
+      "ok": true,
+      "ms": 2982
+    },
+    {
+      "name": "npm run typecheck",
+      "ok": true,
+      "ms": 570
+    },
+    {
+      "name": "npm run lint",
+      "ok": true,
+      "ms": 358
+    },
+    {
+      "name": "npm test",
+      "ok": true,
+      "ms": 377,
+      "results": [
+        "ℹ tests 3",
+        "ℹ pass 3",
+        "ℹ fail 0",
+        "ℹ skipped 0"
+      ]
+    },
+    {
+      "name": "npm run verify:case",
+      "ok": true,
+      "ms": 711
+    },
+    {
+      "name": "npm run build",
+      "ok": true,
+      "ms": 1802
+    }
+  ],
+  "distChecks": [
+    {
+      "file": "dist/assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2",
+      "same": true,
+      "checkoutSha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+      "workingSha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea"
+    },
+    {
+      "file": "dist/assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff",
+      "same": true,
+      "checkoutSha256": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6",
+      "workingSha256": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6"
+    },
+    {
+      "file": "dist/assets/index-BORgTkK7.js",
+      "same": true,
+      "checkoutSha256": "6224c438e540680bcb7b6aa73c5e6ced2704e076a7ae4649b8e42b63c42884db",
+      "workingSha256": "6224c438e540680bcb7b6aa73c5e6ced2704e076a7ae4649b8e42b63c42884db"
+    },
+    {
+      "file": "dist/assets/index-CfHgoiT_.css",
+      "same": true,
+      "checkoutSha256": "478127ea2d4540d2dec93b249fb66719bfe20a55fb9e22c000d3aab3cf7508aa",
+      "workingSha256": "478127ea2d4540d2dec93b249fb66719bfe20a55fb9e22c000d3aab3cf7508aa"
+    },
+    {
+      "file": "dist/assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2",
+      "same": true,
+      "checkoutSha256": "3a00a32f0242b723dcea79935747d6d27dd93675d03ef23f470dfe274e79586a",
+      "workingSha256": "3a00a32f0242b723dcea79935747d6d27dd93675d03ef23f470dfe274e79586a"
+    },
+    {
+      "file": "dist/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2",
+      "same": true,
+      "checkoutSha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
+      "workingSha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68"
+    },
+    {
+      "file": "dist/assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2",
+      "same": true,
+      "checkoutSha256": "94593e69fad0885b2b0b74cd18d036c7e9cd6051b2256ab281a20f5bc9ccb46f",
+      "workingSha256": "94593e69fad0885b2b0b74cd18d036c7e9cd6051b2256ab281a20f5bc9ccb46f"
+    },
+    {
+      "file": "dist/index.html",
+      "same": true,
+      "checkoutSha256": "1db35e14f7a7447cbe28f41dde103e4093759e76ce5f955ff9992e215f679015",
+      "workingSha256": "1db35e14f7a7447cbe28f41dde103e4093759e76ce5f955ff9992e215f679015"
+    },
+    {
+      "file": "dist/plex-license.txt",
+      "same": true,
+      "checkoutSha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+      "workingSha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "file": "dist/public-sans-license.txt",
+      "same": true,
+      "checkoutSha256": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
+      "workingSha256": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5"
+    }
+  ],
+  "end": "2026-12-25T10:41:01.039Z"
+}

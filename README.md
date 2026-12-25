@@ -1,5 +1,7 @@
 # One Receipt, One Claim
 
+[Interactive demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-receipt-one-claim/blob/f5a4c23e40baab9b942c75989be8fad90d561be9/scripts/sdk.mjs) · [Release checks](deployments/release.json)
+
 [Replay the audit](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [SDK calls](scripts/sdk.mjs) · [Public contract reads](evidence/public/bnb.json)
 
 1. Choose **Audit first claim**. Submit A’s unused receipt to B.
@@ -21,3 +23,9 @@ A single transaction commits unique payment and invoice keys. A rejected mismatc
 [Request binding](https://docs.privacypools.com/recipes/payment-request) · [Receipt verification](https://docs.privacypools.com/operations/verify-receipt)
 
 Built by KYUMIN KIM with Codex. Demo software, no real funds. No actual BNB private transfer, relay or discovery was performed.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

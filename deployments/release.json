@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "f5a4c23e40baab9b942c75989be8fad90d561be9",
+  "repository": "https://github.com/openai-lover/one-receipt-one-claim",
+  "website": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:45:41.923000+00:00",
+  "deploymentId": "dpl_7A3bP1rWrirXadb6FXTiT96jk487",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "one-receipt-one-claim",
+    "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:46:18.655Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; script-src 'self' ; style-src 'self'; img-src 'self' blob:; font-src 'self'; media-src 'self'; connect-src 'self' ; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
+        "title": "One Receipt, One Claim",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "One Receipt, One Claim Privacy Pools v2 Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Audit first claim Payment exists Pending Matches invoice Pending Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A ⟶ Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Open First submission Submit the unused receipt to B. Does a matching amount settle it? Next step Restart Disconnect verifier Split payment Local replay · No funds move. The payment records are synthetic. Source and checks",
+        "overflowAt": [],
+        "middle": "One Receipt, One Claim Privacy Pools v2 Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Pause Payment exists Valid Matches invoice Mismatch Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A ⟶ Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Mismatch Wrong invoice B asked for 9BC5. A duplicate check alone would accept this first claim. Next step Restart Disconnect verifier Split payment RC-0381 → B · Wrong invoice Local replay · No funds move. The payment records are synthetic. Source",
+        "final": "One Receipt, One Claim Privacy Pools v2 Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Replay Payment exists Valid Matches invoice Match Ledger entries 2 Payment receipt RC-0469 50.00 ppUSDT Destination 9BC5 ⟶ Invoice A Destination D72A 50.00 ✓ Paid Invoice B Destination 9BC5 50.00 ✓ Paid Approved B settles with its own receipt. The original mismatch cost neither invoice a claim. Next step Restart Disconnect verifier Split payment RC-0381 → B · Wrong invoice RC-0381 → A · Approved RC-0381 → A · Already recorded RC-0469 → B ·",
+        "changed": true,
+        "evidence": "Close ✕ What did we check? Local SDK · Synthetic payments Two v2 requests each reserve two destination hashes before signing. One shared slot stops issuance. The tag only helps find a note. Invoice B · rejected: mismatch 0 Invoice A · verified: local claim 1 Invoice A · rejected: replay 1 Invoice B · verified: local claim 2 30 local mismatch checks · median 0.311 ms · p95 0.423 ms Recorded · BNB mainnet · Read only Block 141392236 · 2026-12-25T10:26:04 UTC Pool implementation matched. ppUSDT enabled with 18 decimals. ASP key matched. The relayer listed the asset. Transfer evidence pending. No real deposit, relay or discovered note. The SDK recomputes the note commitment locally. The ledger checks its destination against the signed request.",
+        "evidenceOpened": true,
+        "fault": "One Receipt, One Claim Privacy Pools v2 Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Replay Payment exists Unknown Matches invoice Pending Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A ⟶ Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Pending Wait for verification No trusted payment record. The ledger stays empty. Next step Restart Restore verifier Split payment RC-0381 → B · Wait for verification Local replay · No funds move. The payment records are synthetic. Source and che",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:46:20.837Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'none'; script-src 'self' ; style-src 'self'; img-src 'self' blob:; font-src 'self'; media-src 'self'; connect-src 'self' ; worker-src 'self' blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
+        "title": "One Receipt, One Claim",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "One Receipt, One Claim Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Audit first claim Payment exists Pending Matches invoice Pending Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Open First submission Submit the unused receipt to B. Does a matching amount settle it? Next step Restart Disconnect verifier Split payment Local replay · No funds move. The payment records are synthetic. Source and checks",
+        "overflowAt": [],
+        "middle": "One Receipt, One Claim Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Pause Payment exists Valid Matches invoice Mismatch Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Mismatch Wrong invoice B asked for 9BC5. A duplicate check alone would accept this first claim. Next step Restart Disconnect verifier Split payment RC-0381 → B · Wrong invoice Local replay · No funds move. The payment records are synthetic. Source and checks",
+        "final": "One Receipt, One Claim Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Replay Payment exists Valid Matches invoice Match Ledger entries 2 Payment receipt RC-0469 50.00 ppUSDT Destination 9BC5 Invoice A Destination D72A 50.00 ✓ Paid Invoice B Destination 9BC5 50.00 ✓ Paid Approved B settles with its own receipt. The original mismatch cost neither invoice a claim. Next step Restart Disconnect verifier Split payment RC-0381 → B · Wrong invoice RC-0381 → A · Approved RC-0381 → A · Already recorded RC-0469 → B · Approved Local rep",
+        "changed": true,
+        "evidence": "Close ✕ What did we check? Local SDK · Synthetic payments Two v2 requests each reserve two destination hashes before signing. One shared slot stops issuance. The tag only helps find a note. Invoice B · rejected: mismatch 0 Invoice A · verified: local claim 1 Invoice A · rejected: replay 1 Invoice B · verified: local claim 2 30 local mismatch checks · median 0.311 ms · p95 0.423 ms Recorded · BNB mainnet · Read only Block 141392236 · 2026-12-25T10:26:04 UTC Pool implementation matched. ppUSDT enabled with 18 decimals. ASP key matched. The relayer listed the asset. Transfer evidence pending. No real deposit, relay or discovered note. The SDK recomputes the note commitment locally. The ledger checks its destination against the signed request.",
+        "evidenceOpened": true,
+        "fault": "One Receipt, One Claim Inspect evidence ↗ Illustration · Synthetic receipts Right payment, wrong invoice? Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post. Replay Payment exists Unknown Matches invoice Pending Ledger entries 0 Payment receipt RC-0381 50.00 ppUSDT Destination D72A Invoice A Destination D72A 50.00 Open Invoice B Destination 9BC5 50.00 Pending Wait for verification No trusted payment record. The ledger stays empty. Next step Restart Restore verifier Split payment RC-0381 → B · Wait for verification Local replay · No funds move. The payment records are synthetic. Source and checks",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:46:21.964Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 5723097,
+      "expectedDuration": 135,
+      "localSha256": "660fe827ccd3a735eb7177a0527233310d9a149ab63b25ecd1de8a0afece2d94",
+      "remoteSha256": "660fe827ccd3a735eb7177a0527233310d9a149ab63b25ecd1de8a0afece2d94",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 2834,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}

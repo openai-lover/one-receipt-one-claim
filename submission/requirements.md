@@ -1,0 +1,29 @@
+# Submission checks
+
+**Status — blocked on a private BNB operation.** The public site demonstrates a local claim audit. The recorded BNB observations establish deployment configuration only.
+
+## Published requirements
+
+The [HackQuest event and partner brief](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) and [BNB Chain deployment reference](https://docs.privacypools.com/deployments/bnb) were checked on 25 December 2026 at 10:43 UTC. The [BNB Chain event announcement](https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes) lists the submission window from 15 December 2026, 12:00 UTC through 15 January 2027, 23:59 UTC. The closing time is 16 January at 08:59 KST. Aim to finish a day earlier. Recheck updates and the account dashboard before filing.
+
+| Requirement | Evidence | Status |
+| --- | --- | --- |
+| Public project code and setup | [Repository](https://github.com/openai-lover/one-receipt-one-claim), [README](../README.md), [clean checkout](../evidence/browser/clean-checkout.json) | Source linked. All six clean-checkout commands passed, including three tests and the verifier. |
+| Public website | [Open the audit](https://one-receipt-one-claim-kyuminkim.vercel.app/) | Signed-out Chrome replay, reload, evidence, failure and restart checked at desktop and mobile widths on 25 December. |
+| Introductory X post | [Draft](x.en.md) | No published post confirmed. |
+| Pitch under three minutes | [Local media report](../media/qc.json), [English captions](../media/captions.en.srt) | Local 135-second encode passed format checks. Confirm signed-out playback of the public URL before using it. |
+| One private v2 SDK operation on BNB mainnet or testnet | [SDK binding](../scripts/sdk.mjs), [local experiment](../evidence/public/requests.json) | **Unmet.** Request creation and synthetic note verification ran locally. No deposit, transfer, withdrawal, swap or yield operation was demonstrated on BNB. |
+| Deployment and network | [Public probe](../evidence/public/bnb.json), [official BNB deployment](https://docs.privacypools.com/deployments/bnb) | Chain 56 read only. No custom contract deployed. No testnet replica claimed. |
+| Problem, features, privacy and limitations | [Entry copy](form.en.md), [internal assessment](../review/decisions.md) | Drafted with the evidence boundary stated. |
+
+The [v2 SDK source](https://github.com/0xbow-io/privacy-pools-v2-monorepo/tree/61fac03acd1fc306164ddc234f7fac4147d04493), [request recipe](https://docs.privacypools.com/recipes/payment-request) and [receipt checks](https://docs.privacypools.com/operations/verify-receipt) explain the protocol components. The project adds invoice binding and claim accounting.
+
+## Account and submission checks
+
+The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful-Web3-Hackathon-Project-Submissions) gives general guidance. Confirm the specific account's registration, project limits, selected team, solo participation from South Korea, original-work requirements, AI disclosure, licensing terms, any partner form, finalist attendance and reviewer access in the live event. Preserve any existing entry ID. There is no confirmed acceptance receipt for this project. The four public fields are tracked in [links.json](links.json). A missing field must remain empty until its destination is independently confirmed.
+
+## Publication check
+
+[Source](https://github.com/openai-lover/one-receipt-one-claim) · [Demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
+
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.

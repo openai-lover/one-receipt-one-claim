@@ -1,12 +1,12 @@
-# BLOCKED · One Receipt, One Claim
+# PUBLISHED_UNCONFIRMED · One Receipt, One Claim
 
 2026-12-25 UTC · Privacy Pools · KYUMIN KIM
 
 [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420769433579791) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 12:40 UTC the event dashboard still had no entry for this project. Final receipt remains unconfirmed. No duplicate submission was made.
 
-Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
+Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](evidence/public/protocol.md).
 
 See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 

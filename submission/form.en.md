@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · PUBLISHED_UNCONFIRMED · 2026-12-25 UTC
 
 Project — One Receipt, One Claim
 
@@ -18,9 +18,17 @@ Video pitch URL — https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Privacy Pools
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 12:40 UTC the event dashboard still had no entry for this project. Final receipt remains unconfirmed. No duplicate submission was made.
 
 Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
+
+## Public profile text
+
+Two invoices have the same amount. One unused receipt belongs to only one of them. Try the first claim, then test a repeat.
+
+One Receipt, One Claim compares a receipt with a pre-agreed destination. Start by claiming B with A’s unused payment. Correct the claim and try it again. The Privacy Pools v2 SDK builds the test request and the local ledger prevents a second credit. This is a synthetic audit exercise.
+
+One of twenty concurrent attempts was accepted. Three of four BNB checks completed with official EVM adapters. At a finalized height both providers agreed on two verifier addresses that differed from the published deployment table. Proof compatibility remains open. No private operation ran on BNB.
 
 ## Supporting project description
 

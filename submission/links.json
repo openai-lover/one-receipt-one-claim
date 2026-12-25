@@ -4,5 +4,6 @@
   "xPost": "https://x.com/bakincoin/status/2136420769433579791",
   "video": "https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4",
   "event": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
-  "submissionStatus": "BLOCKED"
+  "submissionStatus": "PUBLISHED_UNCONFIRMED",
+  "pendingProject": "https://www.hackquest.io/ko/projects/One-Receipt-One-Claim"
 }

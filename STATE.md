@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · One Receipt, One Claim
 
-Latest verified public revision [f5a4c23e40](https://github.com/openai-lover/one-receipt-one-claim/commit/f5a4c23e40baab9b942c75989be8fad90d561be9) · [App](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Video](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Privacy Pools · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420769433579791) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 Updated 2026-12-25 at 10:44 UTC. The [public app](https://one-receipt-one-claim-kyuminkim.vercel.app/) is available. The required private BNB operation and final acceptance remain unverified. The announced deadline is 2027-01-15 at 23:59 UTC, or 2027-01-16 at 08:59 KST.
 

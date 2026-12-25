@@ -1,3 +1,15 @@
+# Account check · BLOCKED
+
+2026-12-25 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420769433579791) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
+
+[Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
+
+## Earlier event and technical review
+
 # Submission checks
 
 **Status — blocked on a private BNB operation.** The public site demonstrates a local claim audit. The recorded BNB observations establish deployment configuration only.
@@ -10,7 +22,7 @@ The [HackQuest event and partner brief](https://www.hackquest.io/hackathons/BNB-
 | --- | --- | --- |
 | Public project code and setup | [Repository](https://github.com/openai-lover/one-receipt-one-claim), [README](../README.md), [clean checkout](../evidence/browser/clean-checkout.json) | Source linked. All six clean-checkout commands passed, including three tests and the verifier. |
 | Public website | [Open the audit](https://one-receipt-one-claim-kyuminkim.vercel.app/) | Signed-out Chrome replay, reload, evidence, failure and restart checked at desktop and mobile widths on 25 December. |
-| Introductory X post | [Draft](x.en.md) | No published post confirmed. |
+| Introductory X post | [Draft](x.en.md) | See the verified permalink in links.json. |
 | Pitch under three minutes | [Local media report](../media/qc.json), [English captions](../media/captions.en.srt) | Local 135-second encode passed format checks. Confirm signed-out playback of the public URL before using it. |
 | One private v2 SDK operation on BNB mainnet or testnet | [SDK binding](../scripts/sdk.mjs), [local experiment](../evidence/public/requests.json) | **Unmet.** Request creation and synthetic note verification ran locally. No deposit, transfer, withdrawal, swap or yield operation was demonstrated on BNB. |
 | Deployment and network | [Public probe](../evidence/public/bnb.json), [official BNB deployment](https://docs.privacypools.com/deployments/bnb) | Chain 56 read only. No custom contract deployed. No testnet replica claimed. |
@@ -26,4 +38,4 @@ The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful
 
 [Source](https://github.com/openai-lover/one-receipt-one-claim) · [Demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
 
-Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. See the dated submission record above for the current status.

@@ -1,5 +1,29 @@
 # One Receipt, One Claim
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+
+Project — One Receipt, One Claim
+
+Prize track — Privacy Pools
+
+Codebase URL — https://github.com/openai-lover/one-receipt-one-claim
+
+App website URL — https://one-receipt-one-claim-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136420769433579791
+
+Video pitch URL — https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Privacy Pools
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
+
+## Supporting project description
+
 **A real payment can still be the wrong claim.**
 
 Privacy Pools — Private Payments, Swaps, and Yield  
@@ -41,4 +65,4 @@ KYUMIN KIM created the concept and used Codex for implementation, testing, desig
 
 [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/one-receipt-one-claim) · [Verification](https://github.com/openai-lover/one-receipt-one-claim/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.

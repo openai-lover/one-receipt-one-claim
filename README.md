@@ -10,9 +10,17 @@
 
 The browser illustrates local results with short, synthetic labels. It handles no private data. In the standalone experiment the official Privacy Pools v2 core SDK and EVM crypto service create two requests, derive note addresses and recompute Poseidon commitments. A pinned local issuer signs the domain, reference, asset, network, pool and complete request after reserving every slot. Ed25519 keys and note openings are ephemeral and never exported. A duplicate-only database misses the very first wrong claim.
 
+## Live proof compatibility is on hold
+
+Two independent BNB RPCs agreed on the vault configuration at finalized block 141400358. The vault referenced different deposit and 1×1 transaction verifier addresses and code hashes from those in the deployment guide. The proxy implementation and ppUSDT configuration matched. A third observation at an earlier block reproduced the discrepancy. The other historical read failed.
+
+[Findings and reproduction](evidence/public/protocol.md) · [Recorded reads](evidence/public/protocol-state.json) · [Official EVM adapters in use](scripts/metadata.mjs)
+
+Run `npm run verify:records` for the offline regression checks. Run `npm run verify:public` for public contract reads without a wallet. **Exit 2 means the verifier mismatch is still present.** The four SDK adapters check public state and previews only. No live payment is claimed.
+
 ## Reproduce with Node 24.12 or newer
 
-Run npm ci, npm run lint, npm test, npm run verify:case, npm run build and npm run preview. The verifier uses a fresh in-memory SQLite database and synthetic commitment set. It requires neither a wallet nor a network connection. npm run probe separately queries the official [BNB deployment](https://docs.privacypools.com/deployments/bnb), relayer and ASP and replaces the public observation. The browser never initiates this probe.
+Run npm ci, npm run lint, npm test, npm run verify:case, npm run build and npm run preview. The verifier uses a fresh in-memory SQLite database and synthetic commitment set. It requires neither a wallet nor a network connection. npm run probe separately queries the official [BNB deployment](https://docs.privacypools.com/deployments/bnb), relayer and ASP and prints the public observation. Add `-- --record` to save a separate recheck. The browser never initiates this probe.
 
 The upstream [MIT SDK at 61fac03](https://github.com/0xbow-io/privacy-pools-v2-monorepo/tree/61fac03acd1fc306164ddc234f7fac4147d04493) is marked private on npm. To rebuild the tree-shaken modules run node scripts/bundle.mjs followed by the absolute path of that checkout. The script resolves EVM crypto imports to equivalent core exports. MIT notices are under vendor. No prover, circuit or BUSL contract is deployed. Public Sans and IBM Plex Mono are served locally under their included licenses.
 

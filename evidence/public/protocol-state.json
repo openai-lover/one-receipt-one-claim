@@ -1,0 +1,343 @@
+{
+  "startedAt": "2026-12-25T11:27:09.360Z",
+  "scope": "Read-only BNB 56 protocol metadata and deterministic nonpayment control. No receipt, deposit, transfer, withdrawal, swap or yield execution.",
+  "sdk": "1.0.2",
+  "commit": "61fac03acd1fc306164ddc234f7fac4147d04493",
+  "deployedByProject": 0,
+  "confirmedTransfers": 0,
+  "providers": [
+    {
+      "provider": "https://bsc-rpc.publicnode.com",
+      "chain": 56,
+      "finalized": 141400358,
+      "hash": "0x00be83867e3348628530f3ca839d72bb90272c0fed0548be74776722738f599d"
+    },
+    {
+      "provider": "https://bsc-dataseed.bnbchain.org",
+      "chain": 56,
+      "finalized": 141400377,
+      "hash": "0x2e73bd2f14efb97be855a343d88c14e3c017228f99cb1803f03ca835a15b5cd9"
+    }
+  ],
+  "observations": [
+    {
+      "provider": "https://bsc-rpc.publicnode.com",
+      "kind": "recent",
+      "height": 141400358,
+      "readComplete": true,
+      "state": {
+        "height": 141400358,
+        "hash": "0x00be83867e3348628530f3ca839d72bb90272c0fed0548be74776722738f599d",
+        "blockUtc": "2026-12-25T11:26:59.000Z",
+        "checkedCalls": [
+          "aspRegistry",
+          "assets",
+          "commitments",
+          "currentRootIndex",
+          "decimals",
+          "depositVerifier",
+          "exchangeRate",
+          "isKnownRoot",
+          "latestASPRoot",
+          "latestIPFSCID",
+          "paused",
+          "poolVault",
+          "previewDeposit",
+          "previewRedeem",
+          "roots",
+          "verifiers"
+        ],
+        "stable": true,
+        "codeHashes": {
+          "depositVerifier": "0x4553d31b9e821dd56a5f09a658d79197d88965822e20ec22cb7f29df62af382f",
+          "transact1x1": "0x2440fb60a451ef891e6ef079441ad855c61b2888a12d77e448315fe747147c49"
+        },
+        "pinnedCodeHashes": {
+          "depositVerifier": "0xe658d2e96dcf785acf351f888dab179628e9afb6c33a949de580753e30e8ed77",
+          "transact1x1": "0xbdbe6c6b6a7067f2bd881593ab8e497c37a4bf0be5995b82993e7812d1068c87"
+        },
+        "contracts": {
+          "vault": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+          "registry": "0x259c0bea1d783c202509bd3b2688d23b8aef58b0",
+          "depositVerifier": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+          "implementation": "0x5f89cd5c3610c2ad870b1b33126d209fecdb69c7",
+          "transact1x1": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+          "selector": "0xc9219a7a",
+          "paused": false
+        },
+        "asset": {
+          "token": "0x6c17be9c864254ca4b2d36223f31ade94b4d64c2",
+          "units": 18,
+          "enabled": true,
+          "minimum": "10000000000000000000",
+          "feeBps": "0",
+          "relayCap": "1200000000000000000000"
+        },
+        "preview": {
+          "shares": "50000000000000000000",
+          "rate": "1006459034154686310",
+          "underlying": "50322951707734315533",
+          "sharesBack": "49999999999999999999"
+        },
+        "association": {
+          "nonzero": true,
+          "cidPresent": true,
+          "rootDigest": "9099cad3baa4d5692640f055d667a79b9cbabbeac424d16426d51cb1afb01256",
+          "cidDigest": "96144c165d5873e32200ad21d4f053fcb56104c83e81d33d01f22d5c61423b5f"
+        },
+        "state": {
+          "index": 7,
+          "nonzero": true,
+          "known": true,
+          "rootDigest": "1e0996aa3ec3e7add7e3f767548d15e9ee6bb977f3c339d6ed9f318792a908ec"
+        },
+        "syntheticOnly": {
+          "commitmentDigest": "3b591dde2d4f1c5592b52f3022c0426cecafd5aa3cffbcd6a14ecdeff9183251",
+          "createdAt": "0"
+        }
+      },
+      "verdict": {
+        "release": "hold",
+        "differences": [
+          {
+            "name": "depositVerifier",
+            "guide": "0x49ab3f48ff9fa603ee81e5f28eb4214798e29862",
+            "observed": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          },
+          {
+            "name": "transact1x1",
+            "guide": "0x1c838ca4bb05838907e99a3e328e14d87a6859c1",
+            "observed": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          }
+        ],
+        "syntheticControl": "absent",
+        "provingCompatibility": "untested",
+        "payment": "unverified"
+      },
+      "ms": 862
+    },
+    {
+      "provider": "https://bsc-dataseed.bnbchain.org",
+      "kind": "recent",
+      "height": 141400358,
+      "readComplete": true,
+      "state": {
+        "height": 141400358,
+        "hash": "0x00be83867e3348628530f3ca839d72bb90272c0fed0548be74776722738f599d",
+        "blockUtc": "2026-12-25T11:26:59.000Z",
+        "checkedCalls": [
+          "aspRegistry",
+          "assets",
+          "commitments",
+          "currentRootIndex",
+          "decimals",
+          "depositVerifier",
+          "exchangeRate",
+          "isKnownRoot",
+          "latestASPRoot",
+          "latestIPFSCID",
+          "paused",
+          "poolVault",
+          "previewDeposit",
+          "previewRedeem",
+          "roots",
+          "verifiers"
+        ],
+        "stable": true,
+        "codeHashes": {
+          "depositVerifier": "0x4553d31b9e821dd56a5f09a658d79197d88965822e20ec22cb7f29df62af382f",
+          "transact1x1": "0x2440fb60a451ef891e6ef079441ad855c61b2888a12d77e448315fe747147c49"
+        },
+        "pinnedCodeHashes": {
+          "depositVerifier": "0xe658d2e96dcf785acf351f888dab179628e9afb6c33a949de580753e30e8ed77",
+          "transact1x1": "0xbdbe6c6b6a7067f2bd881593ab8e497c37a4bf0be5995b82993e7812d1068c87"
+        },
+        "contracts": {
+          "vault": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+          "registry": "0x259c0bea1d783c202509bd3b2688d23b8aef58b0",
+          "depositVerifier": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+          "implementation": "0x5f89cd5c3610c2ad870b1b33126d209fecdb69c7",
+          "transact1x1": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+          "selector": "0xc9219a7a",
+          "paused": false
+        },
+        "asset": {
+          "token": "0x6c17be9c864254ca4b2d36223f31ade94b4d64c2",
+          "units": 18,
+          "enabled": true,
+          "minimum": "10000000000000000000",
+          "feeBps": "0",
+          "relayCap": "1200000000000000000000"
+        },
+        "preview": {
+          "shares": "50000000000000000000",
+          "rate": "1006459034154686310",
+          "underlying": "50322951707734315533",
+          "sharesBack": "49999999999999999999"
+        },
+        "association": {
+          "nonzero": true,
+          "cidPresent": true,
+          "rootDigest": "9099cad3baa4d5692640f055d667a79b9cbabbeac424d16426d51cb1afb01256",
+          "cidDigest": "96144c165d5873e32200ad21d4f053fcb56104c83e81d33d01f22d5c61423b5f"
+        },
+        "state": {
+          "index": 7,
+          "nonzero": true,
+          "known": true,
+          "rootDigest": "1e0996aa3ec3e7add7e3f767548d15e9ee6bb977f3c339d6ed9f318792a908ec"
+        },
+        "syntheticOnly": {
+          "commitmentDigest": "3b591dde2d4f1c5592b52f3022c0426cecafd5aa3cffbcd6a14ecdeff9183251",
+          "createdAt": "0"
+        }
+      },
+      "verdict": {
+        "release": "hold",
+        "differences": [
+          {
+            "name": "depositVerifier",
+            "guide": "0x49ab3f48ff9fa603ee81e5f28eb4214798e29862",
+            "observed": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          },
+          {
+            "name": "transact1x1",
+            "guide": "0x1c838ca4bb05838907e99a3e328e14d87a6859c1",
+            "observed": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          }
+        ],
+        "syntheticControl": "absent",
+        "provingCompatibility": "untested",
+        "payment": "unverified"
+      },
+      "ms": 818
+    },
+    {
+      "provider": "https://bsc-rpc.publicnode.com",
+      "kind": "historical",
+      "height": 141392236,
+      "readComplete": true,
+      "state": {
+        "height": 141392236,
+        "hash": "0xe9b2c95ece6cc9326d05cfdfa72c86c15660cefa9ec6791767baece55e728b54",
+        "blockUtc": "2026-12-25T10:26:04.000Z",
+        "checkedCalls": [
+          "aspRegistry",
+          "assets",
+          "commitments",
+          "currentRootIndex",
+          "decimals",
+          "depositVerifier",
+          "exchangeRate",
+          "isKnownRoot",
+          "latestASPRoot",
+          "latestIPFSCID",
+          "paused",
+          "poolVault",
+          "previewDeposit",
+          "previewRedeem",
+          "roots",
+          "verifiers"
+        ],
+        "stable": true,
+        "codeHashes": {
+          "depositVerifier": "0x4553d31b9e821dd56a5f09a658d79197d88965822e20ec22cb7f29df62af382f",
+          "transact1x1": "0x2440fb60a451ef891e6ef079441ad855c61b2888a12d77e448315fe747147c49"
+        },
+        "pinnedCodeHashes": {
+          "depositVerifier": "0xe658d2e96dcf785acf351f888dab179628e9afb6c33a949de580753e30e8ed77",
+          "transact1x1": "0xbdbe6c6b6a7067f2bd881593ab8e497c37a4bf0be5995b82993e7812d1068c87"
+        },
+        "contracts": {
+          "vault": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+          "registry": "0x259c0bea1d783c202509bd3b2688d23b8aef58b0",
+          "depositVerifier": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+          "implementation": "0x5f89cd5c3610c2ad870b1b33126d209fecdb69c7",
+          "transact1x1": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+          "selector": "0xc9219a7a",
+          "paused": false
+        },
+        "asset": {
+          "token": "0x6c17be9c864254ca4b2d36223f31ade94b4d64c2",
+          "units": 18,
+          "enabled": true,
+          "minimum": "10000000000000000000",
+          "feeBps": "0",
+          "relayCap": "1200000000000000000000"
+        },
+        "preview": {
+          "shares": "50000000000000000000",
+          "rate": "1006457511617905216",
+          "underlying": "50322875580895260806",
+          "sharesBack": "49999999999999999999"
+        },
+        "association": {
+          "nonzero": true,
+          "cidPresent": true,
+          "rootDigest": "0940fb322092090b2c76c8bf8841e7444c7d84b158d297d078a1bd7c6f186a14",
+          "cidDigest": "862ef74d1b88b758b5d31e8e46985c974654a5a898002bf3871e84bfdba22eae"
+        },
+        "state": {
+          "index": 4,
+          "nonzero": true,
+          "known": true,
+          "rootDigest": "b9e1d62330655dc2405e7118aded9a084a02102f59f7379982c956e96ccd6f05"
+        },
+        "syntheticOnly": {
+          "commitmentDigest": "3b591dde2d4f1c5592b52f3022c0426cecafd5aa3cffbcd6a14ecdeff9183251",
+          "createdAt": "0"
+        }
+      },
+      "verdict": {
+        "release": "hold",
+        "differences": [
+          {
+            "name": "depositVerifier",
+            "guide": "0x49ab3f48ff9fa603ee81e5f28eb4214798e29862",
+            "observed": "0x60969d067270ea8538ae83344d941a57e30e11c9",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          },
+          {
+            "name": "transact1x1",
+            "guide": "0x1c838ca4bb05838907e99a3e328e14d87a6859c1",
+            "observed": "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a",
+            "addressDiffers": true,
+            "codeDiffers": true,
+            "pinChanged": false
+          }
+        ],
+        "syntheticControl": "absent",
+        "provingCompatibility": "untested",
+        "payment": "unverified"
+      },
+      "ms": 809
+    },
+    {
+      "provider": "https://bsc-dataseed.bnbchain.org",
+      "kind": "historical",
+      "height": 141392236,
+      "readComplete": false,
+      "error": "ContractCallError",
+      "ms": 225
+    }
+  ],
+  "twoProvidersAgree": true,
+  "priorAssetMatches": true,
+  "liveCompatibility": "unverified",
+  "release": "hold for verifier mismatch",
+  "finishedAt": "2026-12-25T11:27:12.324Z"
+}

@@ -22,4 +22,5 @@ if(await check('chain',()=>client.getChainId())===56){
 await check('relayer',async()=>{const x=await fetch('https://relayer-v2-prod-149184580131.us-east1.run.app/v1/details',{signal:AbortSignal.timeout(12000)});if(!x.ok)throw Error();const j=await x.json();const s=JSON.stringify(j).toLowerCase();return {http:x.status,bscListed:s.includes('"bsc"'),tokenListed:s.includes(d.token),keys:Object.keys(j).slice(0,10)}})
 await check('asp',async()=>{const x=await fetch('https://api-v2.0xbow.io/public-key',{signal:AbortSignal.timeout(12000)});return {http:x.status,keyMatches:(await x.text()).toLowerCase().includes('3f651e2321b9b78c3690064b025b610942cbf755e28d44726378cf853cfd8f34')}})
 const s=JSON.stringify(r,(_,v)=>typeof v==='bigint'?String(v):v,2)
-writeFileSync('evidence/public/bnb.json',s);console.log(s)
+if(process.argv.includes('--record'))writeFileSync('evidence/public/bnb-recheck.json',s)
+console.log(s)

@@ -1,0 +1,63 @@
+{
+  "environment": "Local SDK 1.0.2 / synthetic notes and commitment membership / no BNB transfer",
+  "at": "2026-12-25T10:31:52.749Z",
+  "sdkInitMs": 164,
+  "issueAndPrepareMs": 6,
+  "log": [
+    [
+      "B",
+      "rejected: mismatch",
+      0
+    ],
+    [
+      "A",
+      "verified: local claim",
+      1
+    ],
+    [
+      "A",
+      "rejected: replay",
+      1
+    ],
+    [
+      "B",
+      "verified: local claim",
+      2
+    ]
+  ],
+  "localMismatchMs": [
+    0.347,
+    0.33,
+    0.447,
+    0.364,
+    0.332,
+    0.365,
+    0.341,
+    0.311,
+    0.299,
+    0.308,
+    0.314,
+    0.304,
+    0.311,
+    0.292,
+    0.298,
+    0.29,
+    0.313,
+    0.304,
+    0.352,
+    0.295,
+    0.294,
+    0.293,
+    0.297,
+    0.288,
+    0.301,
+    0.291,
+    0.312,
+    0.367,
+    0.423,
+    0.337
+  ],
+  "medianMs": 0.311,
+  "p95Ms": 0.423,
+  "outcome": "inconclusive: BNB payment evidence pending"
+}

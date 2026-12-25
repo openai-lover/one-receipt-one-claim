@@ -1,0 +1,96 @@
+{
+  "utc": "2026-12-25T10:26:04.280Z",
+  "source": "https://docs.privacypools.com/deployments/bnb",
+  "rpc": "bsc-rpc.publicnode.com",
+  "contracts": {
+    "vault": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+    "implementation": "0x5f89cd5c3610c2ad870b1b33126d209fecdb69c7",
+    "entry": "0xca1e072236d231130059eea6bfceb7f4e9a1f0c3",
+    "registry": "0x259c0bea1d783c202509bd3b2688d23b8aef58b0",
+    "depositVerifier": "0x49ab3f48ff9fa603ee81e5f28eb4214798e29862",
+    "transact1x1": "0x1c838ca4bb05838907e99a3e328e14d87a6859c1",
+    "token": "0x6c17be9c864254ca4b2d36223f31ade94b4d64c2"
+  },
+  "scope": "Read-only state. No private payment or ASP decision.",
+  "checks": {
+    "chain": {
+      "value": 56,
+      "ms": 109
+    },
+    "finalized": {
+      "value": {
+        "hash": "0xe9b2c95ece6cc9326d05cfdfa72c86c15660cefa9ec6791767baece55e728b54",
+        "number": "141392236"
+      },
+      "ms": 854
+    },
+    "vault": {
+      "value": "0x734d250afdad5c1a4a510abb21380a2ec435c89ffc73e805a8a8d74c5cee7568",
+      "ms": 824
+    },
+    "implementation": {
+      "value": "0x50aeafdff3dce3e7ba180f3fdc5eb49fad1da2f07b25b0687ff33b5bdb37e844",
+      "ms": 740
+    },
+    "entry": {
+      "value": "0x734d250afdad5c1a4a510abb21380a2ec435c89ffc73e805a8a8d74c5cee7568",
+      "ms": 452
+    },
+    "registry": {
+      "value": "0x734d250afdad5c1a4a510abb21380a2ec435c89ffc73e805a8a8d74c5cee7568",
+      "ms": 367
+    },
+    "depositVerifier": {
+      "value": "0xe658d2e96dcf785acf351f888dab179628e9afb6c33a949de580753e30e8ed77",
+      "ms": 470
+    },
+    "transact1x1": {
+      "value": "0xbdbe6c6b6a7067f2bd881593ab8e497c37a4bf0be5995b82993e7812d1068c87",
+      "ms": 233
+    },
+    "token": {
+      "value": "0x5c450e53d2af6dff412f32cb862099cfd047542a786613ed8129a22309d7539c",
+      "ms": 164
+    },
+    "implementationSlot": {
+      "value": true,
+      "ms": 118
+    },
+    "logs": {
+      "value": 0,
+      "ms": 162
+    },
+    "units": {
+      "value": 18,
+      "ms": 193
+    },
+    "asset": {
+      "value": [
+        true,
+        "10000000000000000000",
+        "0",
+        "1200000000000000000000"
+      ],
+      "ms": 148
+    },
+    "relayer": {
+      "value": {
+        "http": 200,
+        "bscListed": true,
+        "tokenListed": true,
+        "keys": [
+          "version",
+          "chains"
+        ]
+      },
+      "ms": 314
+    },
+    "asp": {
+      "value": {
+        "http": 200,
+        "keyMatches": true
+      },
+      "ms": 741
+    }
+  }
+}

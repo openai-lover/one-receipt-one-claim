@@ -1,0 +1,188 @@
+{
+  "title": "One Receipt, One Claim",
+  "duration": 135,
+  "actions": [
+    [
+      0.35,
+      "click",
+      "[data-run]"
+    ],
+    [
+      45,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      108,
+      "click",
+      "[data-close]"
+    ],
+    [
+      109,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      115,
+      "click",
+      "[data-split]"
+    ],
+    [
+      122,
+      "click",
+      "[data-restart]"
+    ],
+    [
+      122.4,
+      "click",
+      "[data-run]"
+    ]
+  ],
+  "thumb": 18,
+  "checks": [
+    2,
+    20,
+    40,
+    62,
+    92,
+    134
+  ],
+  "viewport": [
+    1440,
+    720
+  ],
+  "replayHz": 2,
+  "captions": [
+    [
+      0,
+      6,
+      "Two invoices. Same amount. Can a valid receipt fail on its first use?"
+    ],
+    [
+      6,
+      9,
+      "This example is synthetic."
+    ],
+    [
+      9,
+      14,
+      "The payment exists in our test set. The amount matches."
+    ],
+    [
+      14,
+      19,
+      "But B asked for a different destination before payment."
+    ],
+    [
+      19,
+      24,
+      "No duplicate check would catch this. The ledger is empty."
+    ],
+    [
+      24,
+      27,
+      "The receipt stays available."
+    ],
+    [
+      27,
+      31,
+      "Keep this receipt and change just the invoice."
+    ],
+    [
+      31,
+      34,
+      "A matches. Record it once."
+    ],
+    [
+      34,
+      39,
+      "Try it again. The count stays at one."
+    ],
+    [
+      39,
+      45,
+      "B gets its own payment. Two invoices, two valid claims."
+    ],
+    [
+      45,
+      50,
+      "How did we decide? Look at the two destination codes."
+    ],
+    [
+      50,
+      56,
+      "The recipient created a separate Privacy Pools request for each invoice."
+    ],
+    [
+      56,
+      60,
+      "We reserved each destination hash before signing."
+    ],
+    [
+      60,
+      65,
+      "One overlapping slot stops the second request."
+    ],
+    [
+      65,
+      70,
+      "We ran the version two software on synthetic notes."
+    ],
+    [
+      70,
+      75,
+      "It calculated the commitment from the note and its value."
+    ],
+    [
+      75,
+      80,
+      "For this exercise we checked membership in a local test set."
+    ],
+    [
+      80,
+      86,
+      "On BNB Chain, we read the deployed pool and its asset settings."
+    ],
+    [
+      86,
+      91,
+      "That read does not establish a private transfer."
+    ],
+    [
+      91,
+      97,
+      "A live audit needs a disclosed note and a matching entry in the pool."
+    ],
+    [
+      97,
+      103,
+      "The reviewer can check one payment without asking for account history."
+    ],
+    [
+      103,
+      109,
+      "The signed request supplies the missing invoice context."
+    ],
+    [
+      109,
+      115,
+      "If the verifier goes offline, the claim waits."
+    ],
+    [
+      115,
+      122,
+      "Multiple notes go to review. Check their total before approval."
+    ],
+    [
+      122,
+      128,
+      "The pool establishes payment. The request identifies the invoice."
+    ],
+    [
+      128,
+      135,
+      "Audit the first claim and watch the ledger stay at zero."
+    ]
+  ],
+  "website": "one-receipt-one-claim-kyuminkim.vercel.app"
+}

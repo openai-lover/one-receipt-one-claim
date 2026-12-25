@@ -1,5 +1,7 @@
 # One Receipt, One Claim
 
+KYUMIN KIM is the solo builder of One Receipt, One Claim. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
+
 [Interactive demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-receipt-one-claim/blob/f5a4c23e40baab9b942c75989be8fad90d561be9/scripts/sdk.mjs) · [Release checks](deployments/release.json)
 
 [Replay the audit](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [SDK calls](scripts/sdk.mjs) · [Public contract reads](evidence/public/bnb.json)

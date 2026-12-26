@@ -1,5 +1,11 @@
 # One Receipt, One Claim
 
+## Judge walkthrough · 26 December 2026
+
+Run v2 SDK creates fresh requests and tests synthetic notes. A wrong invoice, a correction, a duplicate and a separate payment leave 0, 1, 1 and 2 claims. Changed amounts fail. Missing evidence pauses approval. BNB pool reads are separate. No private transfer or live note discovery was completed.
+
+[Open the interactive check](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 KYUMIN KIM is the solo builder of One Receipt, One Claim. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 [Interactive demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-receipt-one-claim/blob/f5a4c23e40baab9b942c75989be8fad90d561be9/scripts/sdk.mjs) · [Release checks](deployments/release.json)
@@ -9,6 +15,8 @@ KYUMIN KIM is the solo builder of One Receipt, One Claim. I designed the use cas
 1. Choose **Audit first claim**. Submit A’s unused receipt to B.
 2. Verify that a matching amount leaves zero approvals. B reserved a different destination.
 3. Watch A settle, its replay fail, then B settle independently. Disconnect the verifier.
+4. Select **Run v2 SDK** to create fresh synthetic notes and inspect the actual SDK comparison.
+
 
 The browser illustrates local results with short, synthetic labels. It handles no private data. In the standalone experiment the official Privacy Pools v2 core SDK and EVM crypto service create two requests, derive note addresses and recompute Poseidon commitments. A pinned local issuer signs the domain, reference, asset, network, pool and complete request after reserving every slot. Ed25519 keys and note openings are ephemeral and never exported. A duplicate-only database misses the very first wrong claim.
 
@@ -39,3 +47,33 @@ Built by KYUMIN KIM with Codex. Demo software, no real funds. No actual BNB priv
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+
+## Run the v2 SDK on fresh browser data
+
+Choose **Run v2 SDK** on the first screen, then **Issue new requests** to
+repeat with different local inputs. This independently executes the pinned
+[SDK subset](vendor/requests.mjs) and its Poseidon WebAssembly dependency on
+demand. The experiment creates two SDK payment requests with two destination
+hashes each, checks uniqueness, constructs two synthetic notes, recomputes
+their full commitments and checks membership in a two-item local set. The
+same commitment is checked against B, A and A again. Finally B receives a
+separate matching note. The expected ledger sizes are 0, 1, 1 and 2.
+A changed value must fail and an unavailable membership check must hold
+before the result is reported. The abbreviated IDs are for display only.
+The measured time starts after loading the code and includes SDK setup.
+
+The [browser experiment](src/experiment.mjs) uses volatile maps, no wallet,
+no storage and no RPC. It does not issue a signed request or call the
+separate SQLite ledger. The [Node experiment](scripts/sdk.mjs) covers those
+steps. Neither establishes pool inclusion, an actual transfer or an
+on-chain claim. The live proof compatibility issue above is unresolved.
+The public site permits WebAssembly compilation for the SDK. Its
+[build configuration](vite.config.ts) resolves circomlibjs to the same
+buildPoseidon export to avoid browser imports of unrelated Node routines.
+Run the fresh-data test with `node --test tests/experiment.test.mjs`.
+
+On 26 December 2026 local Chrome checks of this build returned the expected
+0, 1, 1, 2 ledger sequence and both controls passed. One measurement at
+1440×720 took 87 ms and another at 390×844 took 83 ms. These are browser
+viewport checks on the same desktop, using synthetic inputs and no outgoing
+network traffic. They are not mobile hardware or transfer latency results.

@@ -6,6 +6,14 @@
   ],
   "duration": 135,
   "sourceFrames": 272,
+  "verification": {
+    "start": 49.7,
+    "end": 68,
+    "measuredClickMs": 415,
+    "text": "One receipt, three attempts.\n\nTwo fresh requests reserve 4 destinations. Each sample note is worth 50 ppUSDT. Compare the first three commitment IDs.\n\nCommitment\tInvoice\tDecision\tEntries\n0x2c86f0…85670\tB\tWrong invoice\t0\n0x2c86f0…85670\tA\tApproved\t1\n0x2c86f0…85670\tA\tReplay blocked\t1\n0x0408cd…7de3e\tB\tApproved\t2\n\nEdited amount rejected · Missing membership check held\n\nSDK computation · 157 ms · Synthetic notes and local membership only. No BNB transfer or live pool proof.",
+    "second": "",
+    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+  },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
   "replayHz": 2,
   "actions": [

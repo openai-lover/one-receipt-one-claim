@@ -1,5 +1,13 @@
 # One Receipt, One Claim
 
+## Judge walkthrough · 26 December 2026
+
+Run v2 SDK creates fresh requests and tests synthetic notes. A wrong invoice, a correction, a duplicate and a separate payment leave 0, 1, 1 and 2 claims. Changed amounts fail. Missing evidence pauses approval. BNB pool reads are separate. No private transfer or live note discovery was completed.
+
+[Open the interactive check](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
+
+## Previous submission record
+
 ## HackQuest entry fields
 
 BNB Privacy Hackathon · SUBMITTED · 2026-12-26 UTC

@@ -50,3 +50,34 @@ el('[data-evidence]').onclick=()=>{
 }
 el('[data-close]').onclick=()=>document.querySelector('dialog')!.close()
 draw()
+
+const auditLab=document.createElement('dialog')
+auditLab.className='experiment'
+auditLab.setAttribute('aria-label','Privacy Pools SDK audit')
+auditLab.innerHTML='<button data-verify-close>Close ×</button><small>Privacy Pools v2 · Browser experiment</small><div id="lab-result" aria-live="polite"></div><button data-repeat>Issue new requests ↻</button>'
+document.body.append(auditLab)
+const repeat=auditLab.querySelector<HTMLButtonElement>('[data-repeat]')!
+auditLab.querySelector('button')!.onclick=()=>auditLab.close()
+async function experiment(){
+ if(repeat.disabled)return
+ if(playing)pause()
+ const report=el('#lab-result')
+ repeat.disabled=true
+ report.textContent='Preparing two fresh requests and recomputing commitments…'
+ if(!auditLab.open)auditLab.showModal()
+ try{
+  const {exercise}=await import('./experiment.mjs')
+  const {rows,slots,ms}=await exercise()
+  report.innerHTML=`<div data-verify-result data-state="measured"><h2>One receipt, three attempts.</h2>
+    <p>Two fresh requests reserve ${slots} destinations. Each sample note is worth 50 ppUSDT. Compare the first three commitment IDs.</p>
+    <table><thead><tr><th>Commitment</th><th>Invoice</th><th>Decision</th><th>Entries</th></tr></thead><tbody>
+    ${rows.map(r=>'<tr><td><code>'+r.note+'</code></td><td>'+r.ref+'</td><td>'+r.outcome+'</td><td>'+r.entries+'</td></tr>').join('')}
+    </tbody></table>
+    <p class="signal">Edited amount rejected · Missing membership check held</p>
+    <p>SDK computation · ${ms} ms · Synthetic notes and local membership only. No BNB transfer or live pool proof.</p></div>`
+ }catch{
+   report.innerHTML='<p data-verify-result data-state="inconclusive">The SDK audit could not finish. No claim was verified.</p>'
+ }finally{repeat.disabled=false}
+}
+el('[data-verify-now]').onclick=experiment
+repeat.onclick=experiment

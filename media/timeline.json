@@ -38,13 +38,12 @@
       "[data-run]"
     ]
   ],
-  "thumb": 18,
+  "thumb": 59,
   "checks": [
     2,
-    20,
-    40,
-    62,
-    92,
+    47,
+    59,
+    72,
     134
   ],
   "viewport": [
@@ -109,24 +108,19 @@
       "How did we decide? Look at the two destination codes."
     ],
     [
-      50,
-      56,
-      "The recipient created a separate Privacy Pools request for each invoice."
+      50.2,
+      55.6,
+      "The browser runs the Privacy Pools software on fresh test notes."
     ],
     [
       56,
-      60,
-      "We reserved each destination hash before signing."
+      61.5,
+      "The wrong claim leaves zero entries. Correct it to see one."
     ],
     [
-      60,
-      65,
-      "One overlapping slot stops the second request."
-    ],
-    [
-      65,
-      70,
-      "We ran the version two software on synthetic notes."
+      62,
+      67.5,
+      "Replay it. Still one. A separate payment brings us to two."
     ],
     [
       70,
@@ -184,5 +178,10 @@
       "Audit the first claim and watch the ledger stay at zero."
     ]
   ],
-  "website": "one-receipt-one-claim-kyuminkim.vercel.app"
+  "website": "one-receipt-one-claim-kyuminkim.vercel.app",
+  "verification": [
+    49.7,
+    68,
+    "One receipt, three attempts"
+  ]
 }

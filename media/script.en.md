@@ -22,13 +22,11 @@
 
 00:00:45  How did we decide? Look at the two destination codes.
 
-00:00:50  The recipient created a separate Privacy Pools request for each invoice.
+00:00:50  The browser runs the Privacy Pools software on fresh test notes.
 
-00:00:56  We reserved each destination hash before signing.
+00:00:56  The wrong claim leaves zero entries. Correct it to see one.
 
-00:01:00  One overlapping slot stops the second request.
-
-00:01:05  We ran the version two software on synthetic notes.
+00:01:02  Replay it. Still one. A separate payment brings us to two.
 
 00:01:10  It calculated the commitment from the note and its value.
 

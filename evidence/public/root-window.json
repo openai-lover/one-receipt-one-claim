@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-26T08:49:33.956Z",
+  "scope": "Public vault snapshot and fixed Poseidon(1,2) tree control. No user data or payments.",
+  "reads": [
+    {
+      "url": "https://bsc-rpc.publicnode.com",
+      "chain": 56,
+      "pool": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+      "number": 141571291,
+      "hash": "0x147b8f1278a9db1599f3b115e9d7fb0944b36d5606756e9bee24b589615434dd",
+      "index": 4,
+      "root": "0x1932c69df40d0b394c0e5df3616c679707d64aa96b28325376891a1cf81a2a34",
+      "known": true,
+      "synthetic": "0x115cc0f5e7d690413df64c6b9662e9cf2a3617f2743245519e19607a4417189a",
+      "controlKnown": false
+    },
+    {
+      "url": "https://bsc-dataseed.bnbchain.org",
+      "chain": 56,
+      "pool": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+      "number": 141571291,
+      "hash": "0x147b8f1278a9db1599f3b115e9d7fb0944b36d5606756e9bee24b589615434dd",
+      "index": 4,
+      "root": "0x1932c69df40d0b394c0e5df3616c679707d64aa96b28325376891a1cf81a2a34",
+      "known": true,
+      "synthetic": "0x115cc0f5e7d690413df64c6b9662e9cf2a3617f2743245519e19607a4417189a",
+      "controlKnown": false
+    }
+  ]
+}

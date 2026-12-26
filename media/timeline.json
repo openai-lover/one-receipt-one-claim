@@ -42,7 +42,9 @@
   "checks": [
     2,
     47,
+    53,
     59,
+    65,
     72,
     134
   ],
@@ -108,19 +110,19 @@
       "How did we decide? Look at the two destination codes."
     ],
     [
-      50.2,
-      55.6,
-      "The browser runs the Privacy Pools software on fresh test notes."
+      50.12,
+      55.55,
+      "The browser signs two practice requests and builds fresh test notes."
     ],
     [
-      56,
-      61.5,
-      "The wrong claim leaves zero entries. Correct it to see one."
+      55.82,
+      61.35,
+      "Change one link in the membership proof. The check fails."
     ],
     [
-      62,
-      67.5,
-      "Replay it. Still one. A separate payment brings us to two."
+      61.62,
+      67.85,
+      "Two nodes confirmed the public pool root. Our notes stay local."
     ],
     [
       70,
@@ -180,7 +182,7 @@
   ],
   "website": "one-receipt-one-claim-kyuminkim.vercel.app",
   "verification": [
-    49.7,
+    49.75,
     68,
     "One receipt, three attempts"
   ]

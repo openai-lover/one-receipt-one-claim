@@ -1,8 +1,12 @@
 # One Receipt, One Claim
 
+## Current browser check
+
+Run v2 SDK signs two practice requests, checks reserved slots and tests local membership paths. A wrong claim, correction, replay and separate receipt leave 0, 1, 1 and 2 approvals. Two BNB nodes recognized a recorded pool root and rejected a control. The notes are synthetic. No private transfer or live note discovery was verified.
+
 ## Judge walkthrough · 26 December 2026
 
-Run v2 SDK creates fresh requests and tests synthetic notes. A wrong invoice, a correction, a duplicate and a separate payment leave 0, 1, 1 and 2 claims. Changed amounts fail. Missing evidence pauses approval. BNB pool reads are separate. No private transfer or live note discovery was completed.
+**Run v2 SDK** signs fresh local requests, verifies Poseidon membership paths and tests synthetic notes. A wrong invoice, a correction, a duplicate and a separate payment leave 0, 1, 1 and 2 claims. Changed amounts fail. Missing evidence pauses approval. BNB pool reads are separate. No private transfer or live note discovery was completed.
 
 [Open the interactive check](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -55,7 +59,7 @@ repeat with different local inputs. This independently executes the pinned
 [SDK subset](vendor/requests.mjs) and its Poseidon WebAssembly dependency on
 demand. The experiment creates two SDK payment requests with two destination
 hashes each, checks uniqueness, constructs two synthetic notes, recomputes
-their full commitments and checks membership in a two-item local set. The
+their full commitments and verifies two local LeanIMT paths using Poseidon. The
 same commitment is checked against B, A and A again. Finally B receives a
 separate matching note. The expected ledger sizes are 0, 1, 1 and 2.
 A changed value must fail and an unavailable membership check must hold
@@ -63,17 +67,25 @@ before the result is reported. The abbreviated IDs are for display only.
 The measured time starts after loading the code and includes SDK setup.
 
 The [browser experiment](src/experiment.mjs) uses volatile maps, no wallet,
-no storage and no RPC. It does not issue a signed request or call the
-separate SQLite ledger. The [Node experiment](scripts/sdk.mjs) covers those
-steps. Neither establishes pool inclusion, an actual transfer or an
+no storage and no RPC. An ephemeral Ed25519 issuer signs a local envelope
+for each request. The [Node experiment](scripts/sdk.mjs) tests the separate
+SQLite ledger and its durable reservation records. Neither establishes pool inclusion, an actual transfer or an
 on-chain claim. The live proof compatibility issue above is unresolved.
 The public site permits WebAssembly compilation for the SDK. Its
 [build configuration](vite.config.ts) resolves circomlibjs to the same
 buildPoseidon export to avoid browser imports of unrelated Node routines.
-Run the fresh-data test with `node --test tests/experiment.test.mjs`.
+Run the fresh-data tests with `node --test tests/experiment.test.mjs tests/proof.test.mjs`.
 
-On 26 December 2026 local Chrome checks of this build returned the expected
+On 26 December 2026 Chrome checks of the earlier set-based version returned the expected
 0, 1, 1, 2 ledger sequence and both controls passed. One measurement at
 1440×720 took 87 ms and another at 390×844 took 83 ms. These are browser
 viewport checks on the same desktop, using synthetic inputs and no outgoing
-network traffic. They are not mobile hardware or transfer latency results.
+network traffic. They exclude the newer signature and path checks and cannot measure transfer latency.
+
+### Which root can the payment claim use?
+
+A local Ed25519 signature binds the chain, vault, token, amount, SDK payment ID, expiry, reference and ordered destination slots. Reversing the two slots or changing the invoice must fail. Both signatures use a new local issuer per run, so they cannot establish a merchant identity. The [path checks](src/proof.mjs) verify each local note commitment against the chosen two-leaf root, reject a changed sibling and keep a missing proof pending. A valid proof for another tree cannot approve a claim.
+
+The [public record](evidence/public/root-window.json) captures two independent RPC responses at [BNB block 141,571,291](https://bscscan.com/block/141571291). The SDK queried [the vault](https://bscscan.com/address/0x0eb42804bf897662af851370eaeadcdbec1b97ed) on both providers. Each recognized its current root and returned false for the fixed LeanIMT root of leaves 1 and 2. The browser recomputes the fixed control and checks the recorded observations. Its random local notes never leave the page. The browser rejects a local path if asked to use the public root instead.
+
+Recheck the public control with `node scripts/root-window.mjs` or verify the saved capture and synthetic exercise offline with `npm run verify:case`. The public call uses only fixed numbers and public contract metadata. No real note, user address or claim is sent. A local inclusion path cannot establish a deposit, ASP eligibility, a spend proof, a successful relay or a BNB transfer. The earlier verifier address differences still place live compatibility on hold.

@@ -7,10 +7,10 @@
   "duration": 135,
   "sourceFrames": 272,
   "verification": {
-    "start": 49.7,
+    "start": 49.75,
     "end": 68,
-    "measuredClickMs": 415,
-    "text": "One receipt, three attempts.\n\nTwo fresh requests reserve 4 destinations. Each sample note is worth 50 ppUSDT. Compare the first three commitment IDs.\n\nCommitment\tInvoice\tDecision\tEntries\n0x2c86f0…85670\tB\tWrong invoice\t0\n0x2c86f0…85670\tA\tApproved\t1\n0x2c86f0…85670\tA\tReplay blocked\t1\n0x0408cd…7de3e\tB\tApproved\t2\n\nEdited amount rejected · Missing membership check held\n\nSDK computation · 157 ms · Synthetic notes and local membership only. No BNB transfer or live pool proof.",
+    "measuredClickMs": 484,
+    "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x1870a2…ab08c\tB\tWrong invoice\t0\n0x1870a2…ab08c\tA\tApproved\t1\n0x1870a2…ab08c\tA\tReplay blocked\t1\n0x04050a…724f5\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 104 ms · Synthetic notes. No live transfer or pool membership proof.",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

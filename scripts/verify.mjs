@@ -35,3 +35,9 @@ const sorted=[...timings].sort((a,b)=>a-b)
 const evidence={environment:'Local SDK 1.0.2 / synthetic notes and commitment membership / no BNB transfer',at:new Date(),sdkInitMs:Math.round(created-start),issueAndPrepareMs:Math.round(issued-created),log,localMismatchMs:timings,medianMs:(sorted[14]+sorted[15])/2,p95Ms:sorted[28],outcome:'inconclusive: BNB payment evidence pending'}
 if(process.argv.includes('--record'))writeFileSync('evidence/public/requests.json',JSON.stringify(evidence,null,2))
 console.log(evidence)
+
+const {exercise}=await import('../src/experiment.mjs')
+const {signatures,paths,publicBlock,rows}=await exercise()
+a.deepEqual([signatures,paths],[2,2])
+a.deepEqual(rows.map(r=>r.entries),[0,1,1,2])
+console.log({localSignatures:signatures,localPaths:paths,recordedControlBlock:publicBlock,liveTransfer:'unverified'})

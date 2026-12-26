@@ -1,5 +1,9 @@
 # Account check · SUBMITTED
 
+## Current browser check
+
+Run v2 SDK signs two practice requests, checks reserved slots and tests local membership paths. A wrong claim, correction, replay and separate receipt leave 0, 1, 1 and 2 approvals. Two BNB nodes recognized a recorded pool root and rejected a control. The notes are synthetic. No private transfer or live note discovery was verified.
+
 2026-12-26 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136672093987368997) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.

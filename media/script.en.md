@@ -22,11 +22,11 @@
 
 00:00:45  How did we decide? Look at the two destination codes.
 
-00:00:50  The browser runs the Privacy Pools software on fresh test notes.
+00:00:50  The browser signs two practice requests and builds fresh test notes.
 
-00:00:56  The wrong claim leaves zero entries. Correct it to see one.
+00:00:55  Change one link in the membership proof. The check fails.
 
-00:01:02  Replay it. Still one. A separate payment brings us to two.
+00:01:01  Two nodes confirmed the public pool root. Our notes stay local.
 
 00:01:10  It calculated the commitment from the note and its value.
 

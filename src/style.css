@@ -9,3 +9,10 @@
 .experiment td:last-child,.experiment th:last-child{text-align:center;font-weight:700}.experiment code{font:14px 'IBM Plex Mono',monospace}
 .experiment .signal{color:#204da8;font-weight:640}.experiment [data-repeat]{float:none;margin-top:10px;color:white;background:var(--blue)}
 @media(max-width:790px){.launch{grid-template-columns:1fr 1fr}.intro .launch button{min-width:0;padding:10px 4px;font-size:14px}.experiment{padding:14px}.experiment td,.experiment th,.experiment code{font-size:11px;padding:9px 2px}.experiment code{overflow-wrap:anywhere}.experiment p{font-size:13px}.experiment h2{font-size:23px}.experiment small{line-height:1.5}}
+.experiment .proof-readout{display:grid;grid-template-columns:1fr 1fr;gap:8px;color:#234aa8;font-size:14px}
+.experiment .proof-readout div{padding:10px 12px;background:#edf3ff;border-left:3px solid #4976cc}
+.experiment .proof-readout b{display:block;font-size:16px;margin-bottom:3px}
+.experiment .public-read{font-size:15px;margin:13px 0 6px}
+.experiment .scope{color:var(--muted);font-size:13px;margin:4px 0}
+@media(max-height:780px){.experiment h2{margin:10px 0}.experiment table{margin:10px 0}.experiment td,.experiment th{padding-block:9px}.experiment p{margin:8px 0}}
+@media(max-width:520px){.experiment .proof-readout,.experiment .public-read,.experiment .scope{font-size:12px}.experiment .proof-readout b{font-size:13px}.experiment .proof-readout div{padding:8px}}

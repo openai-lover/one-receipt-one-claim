@@ -67,14 +67,15 @@ async function experiment(){
  if(!auditLab.open)auditLab.showModal()
  try{
   const {exercise}=await import('./experiment.mjs')
-  const {rows,slots,ms}=await exercise()
+  const {rows,slots,ms,signatures,paths,publicBlock}=await exercise()
   report.innerHTML=`<div data-verify-result data-state="measured"><h2>One receipt, three attempts.</h2>
-    <p>Two fresh requests reserve ${slots} destinations. Each sample note is worth 50 ppUSDT. Compare the first three commitment IDs.</p>
+    <p>Two signed requests reserve ${slots} destinations. Each sample is worth 50 ppUSDT.</p>
     <table><thead><tr><th>Commitment</th><th>Invoice</th><th>Decision</th><th>Entries</th></tr></thead><tbody>
     ${rows.map(r=>'<tr><td><code>'+r.note+'</code></td><td>'+r.ref+'</td><td>'+r.outcome+'</td><td>'+r.entries+'</td></tr>').join('')}
     </tbody></table>
-    <p class="signal">Edited amount rejected · Missing membership check held</p>
-    <p>SDK computation · ${ms} ms · Synthetic notes and local membership only. No BNB transfer or live pool proof.</p></div>`
+    <div class="proof-readout"><div><b>${signatures} signatures</b>Swapped slots rejected</div><div><b>${paths} local paths</b>Changed sibling rejected</div></div>
+    <p class="public-read">BNB snapshot · Block ${publicBlock.toLocaleString('en-US')} · Two nodes recognized the pool root and rejected the fixed test root.</p>
+    <p class="scope">SDK · ${ms} ms · Synthetic notes. No live transfer or pool membership proof.</p></div>`
  }catch{
    report.innerHTML='<p data-verify-result data-state="inconclusive">The SDK audit could not finish. No claim was verified.</p>'
  }finally{repeat.disabled=false}

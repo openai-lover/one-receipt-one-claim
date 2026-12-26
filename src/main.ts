@@ -45,7 +45,7 @@ for(const [sel,key]of [['[data-fault]','offline'],['[data-split]','split']])el(s
 el('[data-evidence]').onclick=()=>{
  if(playing)pause()
  const checks=bnb.checks
- el('#proof').innerHTML='<h3>Local SDK · Synthetic payments</h3><p>Two v2 requests each reserve two destination hashes before signing. One shared slot stops issuance. The tag only helps find a note.</p><div class="log">'+local.log.map(([i,res,n])=>'<div>Invoice '+i+' · '+res+' <b>'+n+'</b></div>').join('')+'</div><p>30 local mismatch checks · median '+local.medianMs+' ms · p95 '+local.p95Ms+' ms</p><h3>Recorded · BNB mainnet · Read only</h3><p>Block '+checks.finalized.value.number+' · '+bnb.utc.slice(0,19)+' UTC<br>Pool implementation matched. ppUSDT enabled with '+checks.units.value+' decimals. ASP key matched. The relayer listed the asset.</p><p><b>Transfer evidence pending.</b> No real deposit, relay or discovered note. The SDK recomputes the note commitment locally. The ledger checks its destination against the signed request.</p>'
+ el('#proof').innerHTML='<h3>Local SDK · Synthetic payments</h3><p>Two v2 requests each reserve two destination hashes before signing. One shared slot stops issuance. The tag only helps find a note.</p><div class="log">'+local.log.map(([i,res,n])=>'<div>Invoice '+i+' · '+res+' <b>'+n+'</b></div>').join('')+'</div><p>30 local mismatch checks · median '+local.medianMs+' ms · p95 '+local.p95Ms+' ms</p><h3>Recorded · BNB mainnet · Read only</h3><p>Block '+checks.finalized.value.number+' · '+bnb.utc.slice(0,19)+' UTC<br>Pool implementation matched. ppUSDT enabled with '+checks.units.value+' decimals. ASP key matched. The relayer listed the asset.</p><p><b>Transfer evidence pending.</b> No public pool deposit, relay or discovered note. See Check BSC proofs for a separate isolated transfer and testnet proof verification. The SDK recomputes the note commitment locally. The ledger checks its destination against the signed request.</p>'
  document.querySelector('dialog')!.showModal()
 }
 el('[data-close]').onclick=()=>document.querySelector('dialog')!.close()
@@ -82,3 +82,6 @@ async function experiment(){
 }
 el('[data-verify-now]').onclick=experiment
 repeat.onclick=experiment
+
+import {present} from './claims'
+el('[data-claims]').onclick=()=>{if(playing)pause();present()}

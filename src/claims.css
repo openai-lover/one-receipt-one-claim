@@ -1,0 +1,13 @@
+.intro .launch [data-claims]{background:white;color:var(--blue);border:1px solid #adc0e1;padding:10px 14px}
+.intro .launch [data-claims]:hover{background:#e2ebff}
+.chain-trial{width:min(95vw,620px);padding:23px;max-height:94dvh}
+.chain-trial h2{margin:9px 0 15px;font-size:27px}
+.chain-trial table{width:100%;border-collapse:collapse;margin:12px 0 0}
+.chain-trial th,.chain-trial td{text-align:left;font-size:14px;padding:8px 0;border-bottom:1px solid #ced9eb}
+.chain-trial td:last-child{font-weight:750;font-variant-numeric:tabular-nums}
+.chain-trial p{font-size:14px;line-height:1.44}
+.chain-trial .rpc{background:var(--pale);padding:12px;display:flex;align-items:center;gap:14px;font-size:14px}
+.chain-trial .rpc button{white-space:nowrap;background:var(--blue);color:white;float:none}
+.chain-trial [data-state=measured]{color:#12563a;font-weight:700}
+.chain-trial small{line-height:1.4;color:var(--muted)}
+@media(max-width:790px){.launch [data-claims]{grid-column:1/-1}.chain-trial{padding:16px}.chain-trial .rpc{flex-wrap:wrap;gap:8px}.chain-trial td,.chain-trial th{font-size:12px}.chain-trial h2{clear:both;font-size:22px}.chain-trial .rpc button{padding:10px}.chain-trial [data-end]{padding:9px}}

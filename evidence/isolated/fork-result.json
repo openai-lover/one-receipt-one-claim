@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-26T11:47:22.480Z",
+  "scope": "Read-only BNB 56 fork. Synthetic native BNB deposit on local chain 31337 only. Transfer verifier test uses local sample roots. No public payment, ASP decision or approval.",
+  "publicWrites": 0,
+  "entry": "0xca1e072236d231130059eea6bfceb7f4e9a1f0c3",
+  "vault": "0x0eb42804bf897662af851370eaeadcdbec1b97ed",
+  "source": "https://bsc-dataseed.bnbchain.org",
+  "height": 141594982,
+  "hash": "0x9a7c59a0662570738f3f0947f73c50cdef9effaceeeecbda1ab32904129f300f",
+  "fork": 31337,
+  "active": [
+    "0x60969d067270ea8538ae83344d941a57e30e11c9",
+    "0xa2c80617578d02b0865ef3b9246ce9fe7c51d23a"
+  ],
+  "selector": "0xc9219a7a",
+  "guide": [
+    "0x49ab3f48ff9fa603ee81e5f28eb4214798e29862",
+    "0x1c838ca4bb05838907e99a3e328e14d87a6859c1"
+  ],
+  "codeHashes": [
+    "0x4553d31b9e821dd56a5f09a658d79197d88965822e20ec22cb7f29df62af382f",
+    "0x2440fb60a451ef891e6ef079441ad855c61b2888a12d77e448315fe747147c49",
+    "0xe658d2e96dcf785acf351f888dab179628e9afb6c33a949de580753e30e8ed77",
+    "0xbdbe6c6b6a7067f2bd881593ab8e497c37a4bf0be5995b82993e7812d1068c87"
+  ],
+  "defaultSdkNetworks": [
+    "11155111"
+  ],
+  "native": [
+    "true",
+    "20000000000000000",
+    "0",
+    "2000000000000000000"
+  ],
+  "ppUSDT": [
+    "true",
+    "10000000000000000000",
+    "0",
+    "1200000000000000000000"
+  ],
+  "controls": [
+    {
+      "circuit": "deposit",
+      "sdkVerified": true,
+      "activeValid": true,
+      "guideValid": false,
+      "altered": false
+    },
+    {
+      "circuit": "transact_1x1",
+      "sdkVerified": true,
+      "activeValid": true,
+      "guideValid": false,
+      "altered": false
+    }
+  ],
+  "deposit": {
+    "token": "synthetic BNB",
+    "units": "50",
+    "success": true,
+    "commitmentRecorded": true,
+    "noteEvents": 1,
+    "recipientDecoded": true,
+    "gasUsed": 605102
+  }
+}

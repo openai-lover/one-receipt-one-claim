@@ -1,0 +1,1 @@
+These artifacts are GPL-3.0-or-later. Their Corresponding Source is circuits-source-v1.0.0.tar.gz, attached to the same GitHub release (v1.0.0 of 0xbow-io/privacy-pools-v2-monorepo): packages/circuits at commit a376d3974571a332cf9fd274a6cf6c20e5b43d18. circomlib is pinned in its package.json.

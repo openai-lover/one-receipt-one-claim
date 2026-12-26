@@ -1,0 +1,1 @@
+{"type":"module","private":true,"scripts":{"test":"node test.mjs","check":"node recheck.mjs"},"dependencies":{"solc":"0.8.32","viem":"2.45.3"}}

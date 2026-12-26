@@ -1,0 +1,186 @@
+{
+  "at": "2026-12-26T11:49:12.605Z",
+  "scope": "Isolated chain 31337, official source contracts and synthetic ERC20, issuer, keys, requests and locally appointed ASP. No real ppUSDT, public funds, actual screening, or live BNB transfer.",
+  "publicWrites": 0,
+  "reference": 141594982,
+  "compiler": "solc 0.8.32, viaIR, Cancun, 200 optimizer runs",
+  "protocol": "61fac03acd1fc306164ddc234f7fac4147d04493",
+  "sdk": "1.0.2",
+  "circuits": "1.0.0",
+  "deployments": [
+    {
+      "name": "PoseidonT3",
+      "gas": 5131120
+    },
+    {
+      "name": "PoseidonT4",
+      "gas": 3118631
+    },
+    {
+      "name": "LeanIMT",
+      "gas": 996935
+    },
+    {
+      "name": "DepositVerifier",
+      "gas": 410525
+    },
+    {
+      "name": "Verifier1x1",
+      "gas": 541805
+    },
+    {
+      "name": "AccessRouter",
+      "gas": 406659
+    },
+    {
+      "name": "TestAsset",
+      "gas": 492863
+    },
+    {
+      "name": "ASPRegistry",
+      "gas": 847066
+    },
+    {
+      "name": "ERC1967Proxy",
+      "gas": 141620
+    },
+    {
+      "name": "Keystore",
+      "gas": 1976555
+    },
+    {
+      "name": "ERC1967Proxy",
+      "gas": 237063
+    },
+    {
+      "name": "PoolVault",
+      "gas": 2915173
+    },
+    {
+      "name": "ERC1967Proxy",
+      "gas": 284993
+    },
+    {
+      "name": "Entrypoint",
+      "gas": 1170939
+    },
+    {
+      "name": "ERC1967Proxy",
+      "gas": 164273
+    }
+  ],
+  "calls": [
+    {
+      "call": "AccessRouter.grantRole",
+      "status": "success",
+      "gas": 51161
+    },
+    {
+      "call": "Entrypoint.setAssetConfiguration",
+      "status": "success",
+      "gas": 113390
+    },
+    {
+      "call": "TestAsset.approve",
+      "status": "success",
+      "gas": 45969
+    },
+    {
+      "call": "Keystore.setAuthPolicy",
+      "status": "success",
+      "gas": 192886
+    },
+    {
+      "call": "Keystore.setAuthPolicy",
+      "status": "success",
+      "gas": 226577
+    },
+    {
+      "call": "Entrypoint.deposit",
+      "status": "success",
+      "gas": 509675
+    },
+    {
+      "call": "Entrypoint.deposit",
+      "status": "success",
+      "gas": 514179
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "reverted",
+      "gas": 76881
+    },
+    {
+      "call": "ASPRegistry.updateASPRoot",
+      "status": "success",
+      "gas": 102514
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "reverted",
+      "gas": 46170
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "success",
+      "gas": 621742
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "reverted",
+      "gas": 335858
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "success",
+      "gas": 630674
+    },
+    {
+      "call": "PoolVault.transact",
+      "status": "reverted",
+      "gas": 338311
+    }
+  ],
+  "claims": [
+    {
+      "receipt": "A",
+      "invoice": "B",
+      "outcome": "rejected: mismatch",
+      "entries": 0
+    },
+    {
+      "receipt": "A",
+      "invoice": "A",
+      "outcome": "verified: local claim",
+      "entries": 1
+    },
+    {
+      "receipt": "A",
+      "invoice": "A",
+      "outcome": "rejected: replay",
+      "entries": 1
+    },
+    {
+      "receipt": "B",
+      "invoice": "B",
+      "outcome": "verified: local claim",
+      "entries": 2
+    }
+  ],
+  "checked": {
+    "signedRequests": 2,
+    "slots": 4,
+    "syntheticUnitsEach": 50,
+    "depositProofs": 2,
+    "transactProofs": 2,
+    "missingAspBlocked": true,
+    "changedHintBlocked": true,
+    "onChainReplaysRejected": 2,
+    "committed": 2,
+    "nullifiersSpent": 2,
+    "discoveredBySdk": 2,
+    "wrongRequestDiscoveries": 0,
+    "alteredHintDiscoveries": 0
+  },
+  "elapsedMs": 4098
+}

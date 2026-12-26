@@ -1,4 +1,12 @@
 # One Receipt, One Claim
+## New evidence · two proofs and four claims
+
+Select **Check BSC proofs**, then **Verify with BSC** for a read-only PublicNode check of the BSC testnet receipt, deployed code, final count, both proofs and two changed outputs. No wallet connection is needed.
+
+- [BSC testnet trial](evidence/claims97/README.md). The self-deployed contract checked synthetic proof statements. The wrong first invoice left zero claims. Correcting it produced one claim. A replay left one. A separate receipt raised the count to two.
+- [Private transfer experiment](evidence/isolated/README.md). The isolated v2 deployment processed two synthetic deposits and two transfers. The recipient SDK found both intended notes. The BNB fork was a separate read-only source for a local deposit and verifier comparison.
+- No live private transfer on an official BNB pool has been established. The video and the following browser exercise cover the earlier replay.
+
 
 ## Current browser check
 

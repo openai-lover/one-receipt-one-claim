@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-26T11:50:43.640Z",
+  "scope": "Local chain 31337 only. The two generated snarkjs Solidity contracts verify the public inputs. The deposit and transfer pairs came from the separate local full-contract experiment.",
+  "compiler": "0.8.32+commit.ebbd65e5.Emscripten.clang",
+  "snarkjs": "0.7.5",
+  "results": [
+    {
+      "name": "Deposit",
+      "sourceHash": "72c2f3459849828af64553da247d538a600476ebd17bfba4ed6ea4f73bafbac0",
+      "pairHash": "1bbd8f3c98c3d0aa40e1cbb920509c299a6c19667d08fa0fccb4d59cf2c8996f",
+      "runtime": "0xe0ff586d4de9b0fa684bbba1cdfcaa66ba494b74664c70ea9150104cc515b93e",
+      "deployGas": 406886,
+      "checks": [
+        {
+          "invoice": "A",
+          "valid": true,
+          "rejectedSingleSignalChanges": 4,
+          "txGas": 235698
+        },
+        {
+          "invoice": "B",
+          "valid": true,
+          "rejectedSingleSignalChanges": 4,
+          "txGas": 235698
+        }
+      ]
+    },
+    {
+      "name": "Transact1x1",
+      "sourceHash": "24d3a58235c992c37b6d3cc913e5108e70d9ebf723624397547b55cab37b2dfe",
+      "pairHash": "1fff96eabe6eebbb0355388d48923082ea3f0af4654b5e7a3c2eb81be724e9e8",
+      "runtime": "0xbc4f594dc333ded9cfbf1dc3c7c0ebb2bba92ed35133199c8e6eff8e5db6d5cf",
+      "deployGas": 486142,
+      "checks": [
+        {
+          "invoice": "A",
+          "valid": true,
+          "rejectedSingleSignalChanges": 8,
+          "txGas": 263903
+        },
+        {
+          "invoice": "B",
+          "valid": true,
+          "rejectedSingleSignalChanges": 8,
+          "txGas": 263939
+        }
+      ]
+    }
+  ]
+}

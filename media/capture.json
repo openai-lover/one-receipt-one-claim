@@ -4,53 +4,130 @@
     1440,
     720
   ],
-  "duration": 135,
-  "sourceFrames": 272,
+  "duration": 113,
+  "sourceFrames": 77,
   "verification": {
-    "start": 49.75,
-    "end": 68,
-    "measuredClickMs": 484,
-    "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x1870a2…ab08c\tB\tWrong invoice\t0\n0x1870a2…ab08c\tA\tApproved\t1\n0x1870a2…ab08c\tA\tReplay blocked\t1\n0x04050a…724f5\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 104 ms · Synthetic notes. No live transfer or pool membership proof.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "start": 19,
+    "end": 64,
+    "measuredClickMs": 563,
+    "text": "2 proofs passed · 2 changed outputs rejected. Block 150724790",
+    "second": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof.",
+    "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
+    "stampUTC": "2026-12-26T12:13:05.597Z",
+    "recorded": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\nRecorded events. Live check reads PublicNode.\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
+    "resultText": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\n2 proofs passed · 2 changed outputs rejected. Block 150724790\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
+    "calls": [
+      "eth_chainId",
+      "eth_getTransactionReceipt",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_getBlockByNumber"
+    ],
+    "clicks": [
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": 20.5,
+        "selector": "[data-claims]"
+      },
+      {
+        "at": 30.5,
+        "selector": "[data-live]"
+      },
+      {
+        "at": 64,
+        "selector": "[data-end]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": 95,
+        "selector": "[data-verify-now]"
+      },
+      {
+        "at": 106,
+        "selector": "[data-verify-close]"
+      }
+    ],
+    "sdk": {
+      "start": 94,
+      "end": 106,
+      "measuredClickMs": 642,
+      "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof."
+    },
+    "scope": "Real-clock browser clicks. The BSC result requires the measured state and observed RPC reads. The second test creates fresh local SDK samples. Null cut times denote off-camera preparation. Framing, holds and transitions are edited."
   },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
+  "mode": "Presentation clock for the synthetic invoice replay. A separate real clock captures the network and SDK checks on the same build.",
   "replayHz": 2,
   "actions": [
     {
       "at": 0.35,
       "op": "click",
+      "target": "[data-run]",
       "completed": 0.35
     },
     {
-      "at": 45,
+      "at": 18.8,
       "op": "click",
-      "completed": 45
+      "target": "[data-run]",
+      "completed": 18.8
     },
     {
-      "at": 108,
+      "at": 72,
       "op": "click",
-      "completed": 108
+      "target": "[data-next]",
+      "completed": 72
     },
     {
-      "at": 109,
+      "at": 79,
       "op": "click",
-      "completed": 109
+      "target": "[data-next]",
+      "completed": 79
     },
     {
-      "at": 115,
+      "at": 84,
       "op": "click",
-      "completed": 115
+      "target": "[data-next]",
+      "completed": 84
     },
     {
-      "at": 122,
+      "at": 106,
       "op": "click",
-      "completed": 122
+      "target": "[data-restart]",
+      "completed": 106
     },
     {
-      "at": 122.4,
+      "at": 106.5,
       "op": "click",
-      "completed": 122.4
+      "target": "[data-run]",
+      "completed": 106.5
+    },
+    {
+      "at": 108.5,
+      "op": "click",
+      "target": "[data-next]",
+      "completed": 108.5
     }
   ],
   "scriptErrors": []

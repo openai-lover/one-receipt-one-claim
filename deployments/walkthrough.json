@@ -1,35 +1,99 @@
 {
-  "previousRevision": "673a413703da21b5ce98103d91192eb6d5608781",
-  "scope": "The site archive includes additional opt-in trials. The movie and captured playback document the preceding version. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "e49487ebb12a48f48c8ee915ca002333fdc652c6",
+  "scope": "The English walkthrough uses the preceding live trial. The new release adds a video link and social metadata to the same testnet checks. Deployment status is checked separately. Prior release records describe the preceding cut.",
   "tests": 17,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "6470b7aea01d60ac52aad5fc9f607dd8e16970d96ec12a9f2a638f5685edc748",
-    "media/pitch.mp4": "7803dd37bc4c0a769ec3afcf0d4cc60868ccd23c605997066e4b6eaa1bfc55c6",
-    "media/captions.en.srt": "77c0cfd8afb3b479f57feafa03f0f88a1f98683f73a93d6c9aca3e27107e02c8",
-    "media/thumbnail.png": "0d2ac7aa62f76bc1b4aabe4098790f16aa579f84d3da99892d61acadfda19701"
+    "deployments/web.tar.gz": "5328ae4ecc1fc084b74a487b7f488a74ed62ebaae65c00dd95db74f65c490426",
+    "media/pitch.mp4": "9eda5ae6e36f74422871c52e661e51de152cedaba7c117171f0aba095559cb51",
+    "media/captions.en.srt": "e73dc08b85590255d61acf711c750e245a480a40cf1fdee88baa77ee754e66d9",
+    "media/thumbnail.png": "d793e5f9ee97c6c6e634d898e99288d35ae92a87e3ca3d21c5aad28bfe797a75"
   },
   "assets": {
-    "assets/ccip-lEXJ2Scm.js": "4148fcddd9d17c4b63721fd2c0eadd1042a27b6abed6d0537819d77346ddeb3c",
-    "assets/experiment-CzSPeg2j.js": "1c77fb81bf98d59d57ae5bfcb29350ead8dd6518d77b78a49185cc157acdc35e",
+    "assets/ccip-DxbwPo0F.js": "c8c20d0479fe0fbe671f8532558f86efce1aed001b8d84ea300c154abbb0d502",
+    "assets/experiment-CW4uJhO8.js": "de51d45a43337503014f1d5a5070abb33b7c7038e67d8a8b272dd84b7cb44f81",
     "assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
     "assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6",
-    "assets/index-Brlyyh8T.css": "1715e77245c88581e114fdf6589087728feb6750c3cd1077d2c62606e751930d",
-    "assets/index-CHineFSj.js": "efabc4d97bc5ec23747ab0134be3202a4da8a7bdd52931f219adb11cb9db65bf",
+    "assets/index-CIWii1vG.css": "b3a481afdd347b009118991e7e4d6bcab12d245369f67bc37016976a7a022451",
+    "assets/index-nJKr9uxP.js": "1f881966141d14f4e938614e5c9e4eff08ba9cfeca18f3d27441cb28c3c0077d",
     "assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2": "3a00a32f0242b723dcea79935747d6d27dd93675d03ef23f470dfe274e79586a",
     "assets/public-sans-latin-wght-normal-DdeTHZLK.woff2": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
     "assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2": "94593e69fad0885b2b0b74cd18d036c7e9cd6051b2256ab281a20f5bc9ccb46f",
-    "index.html": "9fa1da168ef7c68b07f622bf4cd5484cbd8ea752daa847846301c7c44249fae1",
+    "index.html": "ccfdbb871b6b1d3e5dd2a250daa65bac25181dd0bf8f0d3c2b1375550fa5589d",
     "plex-license.txt": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
     "public-sans-license.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5"
   },
-  "duration": 135,
+  "duration": 113,
   "verification": {
-    "start": 49.75,
-    "end": 68,
-    "measuredClickMs": 484,
-    "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x1870a2…ab08c\tB\tWrong invoice\t0\n0x1870a2…ab08c\tA\tApproved\t1\n0x1870a2…ab08c\tA\tReplay blocked\t1\n0x04050a…724f5\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 104 ms · Synthetic notes. No live transfer or pool membership proof.",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "start": 19,
+    "end": 64,
+    "measuredClickMs": 563,
+    "text": "2 proofs passed · 2 changed outputs rejected. Block 150724790",
+    "second": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof.",
+    "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
+    "stampUTC": "2026-12-26T12:13:05.597Z",
+    "recorded": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\nRecorded events. Live check reads PublicNode.\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
+    "resultText": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\n2 proofs passed · 2 changed outputs rejected. Block 150724790\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
+    "calls": [
+      "eth_chainId",
+      "eth_getTransactionReceipt",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_call",
+      "eth_getBlockByNumber"
+    ],
+    "clicks": [
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": 20.5,
+        "selector": "[data-claims]"
+      },
+      {
+        "at": 30.5,
+        "selector": "[data-live]"
+      },
+      {
+        "at": 64,
+        "selector": "[data-end]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": null,
+        "selector": "[data-next]"
+      },
+      {
+        "at": 95,
+        "selector": "[data-verify-now]"
+      },
+      {
+        "at": 106,
+        "selector": "[data-verify-close]"
+      }
+    ],
+    "sdk": {
+      "start": 94,
+      "end": 106,
+      "measuredClickMs": 642,
+      "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof."
+    },
+    "scope": "Real-clock browser clicks. The BSC result requires the measured state and observed RPC reads. The second test creates fresh local SDK samples. Null cut times denote off-camera preparation. Framing, holds and transitions are edited."
   }
 }

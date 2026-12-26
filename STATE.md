@@ -2,20 +2,15 @@
 
 Check BSC proofs opens four BSC testnet claim decisions. Verify with BSC rechecks two v2 proofs, then changes one output per proof. The SDK transfers and note discovery ran in an isolated devnet. The independent public contract verifies synthetic proof statements. It does not transfer public pool funds.
 
-## Earlier recorded walkthrough
+[Try the demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
 
+[Media checks](media/qc.json) · [Release manifest](deployments/walkthrough.json) · [Submission links](submission/links.json)
 
-## Judge walkthrough · 26 December 2026
+## Earlier submissions and checks
 
-Run v2 SDK signs two practice requests, checks reserved slots and tests local membership paths. A wrong claim, correction, replay and separate receipt leave 0, 1, 1 and 2 approvals. Two BNB nodes recognized a recorded pool root and rejected a control. The notes are synthetic. No private transfer or live note discovery was verified.
-
-[Open the interactive check](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
-
-## Previous submission record
+These notes describe the original release. The testnet evidence above supersedes its earlier limits.
 
 2026-12-26 UTC · Privacy Pools · KYUMIN KIM
-
-[Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136672093987368997) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.
 

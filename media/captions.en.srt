@@ -19,102 +19,91 @@ destination before payment.
 
 5
 00:00:19,000 --> 00:00:24,000
+Open Check BSC proofs to
+see all four decisions.
+
+6
+00:00:24,000 --> 00:00:29,000
+Our testnet contract has two
+fixed invoice assignments.
+
+7
+00:00:29,000 --> 00:00:34,000
+Click Verify with BSC to read the
+receipt and check both proofs.
+
+8
+00:00:34,000 --> 00:00:39,000
+Both proofs pass. Change either
+output commitment and the check fails.
+
+9
+00:00:39,000 --> 00:00:44,000
+Where did these proofs come from?
+We ran Privacy Pools version two.
+
+10
+00:00:44,000 --> 00:00:49,000
+Both transfers used test tokens
+on an isolated local chain.
+
+11
+00:00:49,000 --> 00:00:54,000
+The SDK found two encrypted
+notes for the matching requests.
+
+12
+00:00:54,000 --> 00:00:58,000
+The wrong requests found neither note.
+
+13
+00:00:58,000 --> 00:01:04,000
+The testnet only verifies proofs. We
+moved no funds through a public pool.
+
+14
+00:01:04,000 --> 00:01:09,000
 No duplicate check would catch
 this. The ledger is empty.
 
-6
-00:00:24,000 --> 00:00:27,000
+15
+00:01:09,000 --> 00:01:12,000
 The receipt stays available.
 
-7
-00:00:27,000 --> 00:00:31,000
+16
+00:01:12,000 --> 00:01:16,000
 Keep this receipt and
 change just the invoice.
 
-8
-00:00:31,000 --> 00:00:34,000
+17
+00:01:16,000 --> 00:01:19,000
 A matches. Record it once.
 
-9
-00:00:34,000 --> 00:00:39,000
+18
+00:01:19,000 --> 00:01:24,000
 Try it again. The count stays at one.
 
-10
-00:00:39,000 --> 00:00:45,000
+19
+00:01:24,000 --> 00:01:30,000
 B gets its own payment. Two
 invoices, two valid claims.
 
-11
-00:00:45,000 --> 00:00:50,000
+20
+00:01:30,000 --> 00:01:35,000
 How did we decide? Look at
 the two destination codes.
 
-12
-00:00:50,120 --> 00:00:55,550
+21
+00:01:35,120 --> 00:01:40,550
 The browser signs two practice
 requests and builds fresh test notes.
 
-13
-00:00:55,820 --> 00:01:01,350
+22
+00:01:40,820 --> 00:01:46,000
 Change one link in the membership
 proof. The check fails.
 
-14
-00:01:01,620 --> 00:01:07,850
-Two nodes confirmed the public
-pool root. Our notes stay local.
-
-15
-00:01:10,000 --> 00:01:15,000
-It calculated the commitment
-from the note and its value.
-
-16
-00:01:15,000 --> 00:01:20,000
-For this exercise we checked
-membership in a local test set.
-
-17
-00:01:20,000 --> 00:01:26,000
-On BNB Chain, we read the deployed
-pool and its asset settings.
-
-18
-00:01:26,000 --> 00:01:31,000
-That read does not establish
-a private transfer.
-
-19
-00:01:31,000 --> 00:01:37,000
-A live audit needs a disclosed note
-and a matching entry in the pool.
-
-20
-00:01:37,000 --> 00:01:43,000
-The reviewer can check one payment
-without asking for account history.
-
-21
-00:01:43,000 --> 00:01:49,000
-The signed request supplies
-the missing invoice context.
-
-22
-00:01:49,000 --> 00:01:55,000
-If the verifier goes
-offline, the claim waits.
-
 23
-00:01:55,000 --> 00:02:02,000
-Multiple notes go to review.
-Check their total before approval.
-
-24
-00:02:02,000 --> 00:02:08,000
-The pool establishes payment. The
-request identifies the invoice.
-
-25
-00:02:08,000 --> 00:02:15,000
+00:01:46,000 --> 00:01:53,000
 Audit the first claim and
 watch the ledger stay at zero.

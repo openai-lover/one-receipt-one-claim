@@ -47,7 +47,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 let browser
 try {
   const frames=new Map(),frameCount=Math.round(duration*30),performed=[]
+  let prior=null
   function frame(t,jpeg) {
+    if(prior?.equals(jpeg)) return
+    prior=jpeg
     const n=Math.max(0,Math.floor(t*30))
     if(n>=frameCount) return
     const file=n+'.jpg'
@@ -76,30 +79,84 @@ try {
   trial.on('pageerror',e=>errors.push(e.name))
   await trial.goto(url,{waitUntil:'load',timeout:30000})
   await trial.evaluate(()=>document.fonts.ready)
-  const button=trial.locator('button[data-verify-now]')
-  await button.hover()
-  const before=await trial.screenshot({type:'jpeg',quality:96})
-  const tick=performance.now()
-  await button.click()
-  const box=trial.locator('[data-verify-result]').filter({hasText:phrase})
-  await box.waitFor({state:'visible',timeout:16000}).catch(async e=>{console.log('Test result',await trial.locator('[data-verify-result]').allTextContents());throw e})
-  const elapsed=Math.round(performance.now()-tick)
-  const content=await box.innerText()
-  if(/incomplete|inconclusive|could not|saved portal result/i.test(content)) throw Error(content)
-  await trial.evaluate(()=>document.fonts.ready)
-  await delay(240)
-  const after=await trial.screenshot({type:'jpeg',quality:96})
-  let negative,second=''
-  if(phrase==='Exact amount matched'){
-    await trial.locator('[data-fault]').click()
-    await button.click()
-    const rejected=trial.locator('[data-verify-result]').filter({hasText:'One zatoshi short'})
-    await rejected.waitFor({state:'visible',timeout:6000})
-    second=await rejected.innerText()
-    negative=await trial.screenshot({type:'jpeg',quality:96})
+  const shot=()=>trial.screenshot({type:'jpeg',quality:97})
+  const clicks=[],calls=[]
+  const click=async (selector,at)=>{
+    await trial.locator(selector).click({timeout:5000})
+    clicks.push({at,selector})
   }
-  console.log('Verified',content.slice(0,330),elapsed)
-  const snapshot=async t=>frame(t,t>=trialStart&&t<trialEnd?(t<trialStart+1?before:negative&&t>=102?negative:after):await page.screenshot({type:'jpeg',quality:96,animations:virtual?'disabled':'allow',timeout:5000}))
+  trial.on('request',r=>{
+    if(r.url().startsWith('https://bsc-testnet-rpc.publicnode.com/') && r.method()==='POST'){
+      const raw=r.postDataJSON()
+      for(const {method} of (Array.isArray(raw)?raw:[raw]))calls.push(method)
+    }
+  })
+  // Match the paused wrong-invoice state in the main replay, without a timer.
+  await click('[data-next]',null)
+  await click('[data-next]',null)
+  if(await trial.locator('#status').innerText()!=='Wrong invoice')throw Error('Wrong invoice state absent')
+  const views={},cuts=plan.cuts
+  await trial.locator('[data-claims]').hover()
+  views.open=await shot()
+  await click('[data-claims]',cuts.saved)
+  const dlg=trial.locator('.chain-trial[open]')
+  const row=dlg.locator('[role=status]')
+  if(await row.getAttribute('data-state')!=='saved')throw Error('No recorded state')
+  await trial.evaluate(()=>document.fonts.ready)
+  const recorded=await dlg.innerText()
+  const fit=await dlg.evaluate(el=>el.scrollHeight<=el.clientHeight+1&&el.scrollWidth<=el.clientWidth+1)
+  if(!fit)throw Error('Evidence clipped')
+  views.saved=await shot()
+  await trial.locator('[data-live]').hover()
+  views.verify=await shot()
+  const stampUTC=new Date().toISOString()
+  const tick=performance.now()
+  await click('[data-live]',cuts.pending)
+  await row.evaluate(el=>{if(el.dataset.state!=='pending')throw Error('Expected live request')})
+  views.pending=await shot()
+  await dlg.locator('[data-state=measured],[data-state=incomplete]').waitFor({timeout:55000})
+  const elapsed=Math.round(performance.now()-tick)
+  const content=await row.innerText()
+  if(await row.getAttribute('data-state')!=='measured'||!content.includes(phrase))throw Error(content)
+  if(!calls.includes('eth_getTransactionReceipt')||calls.filter(c=>c==='eth_call').length<5)throw Error('Missing BSC RPC reads')
+  views.result=await shot()
+  const resultText=await dlg.innerText()
+  const closeup=(source,top,height)=>{
+    const h=2*Math.floor(height/2),w=h*2
+    return execFileSync(ffmpeg,['-nostdin','-hide_banner','-loglevel','error','-i','pipe:0','-vf','crop='+w+':'+h+':(iw-ow)/2:'+top+',scale=1920:960:flags=lanczos','-frames:v','1','-q:v','1','-f','image2pipe','-c:v','mjpeg','pipe:1'],{input:source,maxBuffer:4000000})
+  }
+  const ratio=Math.min(1920/width,960/height)
+  const first=await dlg.boundingBox(),rowBox=await row.boundingBox()
+  const bottom=Math.min(Math.floor((first.y+first.height)*ratio+12),960)
+  const top=Math.max(Math.floor(first.y*ratio)-16,0)
+  views.rows=closeup(views.saved,top,522)
+  views.confirmed=closeup(views.result,Math.min(960-484,Math.floor(rowBox.y*ratio-242)),484)
+  views.transfer=closeup(views.result,bottom-486,486)
+  views.returning=views.result
+  await click('[data-end]',trialEnd)
+  for(let i=0;i<3;i++)await click('[data-next]',null)
+  const sdk=trial.locator('button[data-verify-now]')
+  await sdk.hover()
+  views.sdk=await shot()
+  const started=performance.now()
+  await click('[data-verify-now]',cuts.browser)
+  const box=trial.locator('[data-verify-result][data-state=measured]').filter({hasText:plan.sdk[2]})
+  await box.waitFor({state:'visible',timeout:32000})
+  const browserMs=Math.round(performance.now()-started), second=await box.innerText()
+  if(!second.includes('Changed sibling rejected')||!second.includes('Swapped slots rejected'))throw Error('SDK controls incomplete')
+  await trial.evaluate(()=>document.fonts.ready)
+  await delay(200)
+  views.browser=await shot()
+  const sdkBox=await trial.locator('.experiment[open]').boundingBox()
+  views.controls=closeup(views.browser,Math.min(960-520,Math.max(0,Math.ceil((sdkBox.y+sdkBox.height)*ratio)-520)),520)
+  await click('[data-verify-close]',plan.sdk[1])
+  console.log('Measured',content,elapsed,second.slice(0,40),browserMs)
+  const snapshot=async t=>{
+    if((t>=trialStart&&t<trialEnd)||(t>=plan.sdk[0]&&t<plan.sdk[1])){
+      const key=Object.entries(cuts).filter(([,at])=>at<=t).at(-1)[0]
+      frame(t,views[key])
+    }else frame(t,await page.screenshot({type:'jpeg',quality:96,animations:virtual?'disabled':'allow',timeout:5000}))
+  }
   async function act([at,op,target,value]) {
     const element=target?page.locator(target).first():null
     if(op==='click') await element.click({timeout:5500})
@@ -110,7 +167,7 @@ try {
     else if(op==='top') await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}))
     else if(op==='assert') await element.waitFor({state:'visible'})
     else throw Error('Unexpected action '+op)
-    performed.push({at,op,completed:virtual?at:Math.round((performance.now()-begin))/1000})
+    performed.push({at,op,target,completed:virtual?at:Math.round((performance.now()-begin))/1000})
     console.log('Captured',at,op)
   }
   let begin=0
@@ -141,7 +198,7 @@ try {
   }
   await browser.close();browser=null
   const entries=[...frames.entries()].sort((a,b)=>a[0]-b[0])
-  const meta={version,viewport:[width,height],duration,sourceFrames:entries.length,verification:{start:trialStart,end:trialEnd,measuredClickMs:elapsed,text:content,second,scope:"Separate real-clock check on the production build. Hold times in video are editorial."},mode:virtual?'Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.':'Live browser screencast',replayHz:virtual,actions:performed,scriptErrors:errors}
+  const meta={version,viewport:[width,height],duration,sourceFrames:entries.length,verification:{start:trialStart,end:trialEnd,measuredClickMs:elapsed,text:content,second,url,stampUTC,recorded,resultText,calls,clicks,sdk:{start:plan.sdk[0],end:plan.sdk[1],measuredClickMs:browserMs,text:second},scope:"Real-clock browser clicks. The BSC result requires the measured state and observed RPC reads. The second test creates fresh local SDK samples. Null cut times denote off-camera preparation. Framing, holds and transitions are edited."},mode:virtual?'Presentation clock for the synthetic invoice replay. A separate real clock captures the network and SDK checks on the same build.':'Live browser screencast',replayHz:virtual,actions:performed,scriptErrors:errors}
   save('capture.json',JSON.stringify(meta,null,2)+'\n')
   if(errors.length) throw Error('Uncaught browser errors '+errors)
   const lines=entries.map(([n,file],i)=>'file '+file+'\nduration '+(((entries[i+1]||[frameCount])[0]-n)/30).toFixed(7))

@@ -1,26 +1,18 @@
 # One Receipt, One Claim
+
+[Try the demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
+
 ## New evidence · two proofs and four claims
 
 Select **Check BSC proofs**, then **Verify with BSC** for a read-only PublicNode check of the BSC testnet receipt, deployed code, final count, both proofs and two changed outputs. No wallet connection is needed.
 
 - [BSC testnet trial](evidence/claims97/README.md). The self-deployed contract checked synthetic proof statements. The wrong first invoice left zero claims. Correcting it produced one claim. A replay left one. A separate receipt raised the count to two.
 - [Private transfer experiment](evidence/isolated/README.md). The isolated v2 deployment processed two synthetic deposits and two transfers. The recipient SDK found both intended notes. The BNB fork was a separate read-only source for a local deposit and verifier comparison.
-- No live private transfer on an official BNB pool has been established. The video and the following browser exercise cover the earlier replay.
+- No live private transfer on an official BNB pool has been established. The [English video](media/README.md) separates local transfers from the BSC proof checks.
 
-
-## Current browser check
-
-Run v2 SDK signs two practice requests, checks reserved slots and tests local membership paths. A wrong claim, correction, replay and separate receipt leave 0, 1, 1 and 2 approvals. Two BNB nodes recognized a recorded pool root and rejected a control. The notes are synthetic. No private transfer or live note discovery was verified.
-
-## Judge walkthrough · 26 December 2026
-
-**Run v2 SDK** signs fresh local requests, verifies Poseidon membership paths and tests synthetic notes. A wrong invoice, a correction, a duplicate and a separate payment leave 0, 1, 1 and 2 claims. Changed amounts fail. Missing evidence pauses approval. BNB pool reads are separate. No private transfer or live note discovery was completed.
-
-[Open the interactive check](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the new pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+## Rehearse the wrong claim
 
 KYUMIN KIM is the solo builder of One Receipt, One Claim. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
-
-[Interactive demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/one-receipt-one-claim/blob/f5a4c23e40baab9b942c75989be8fad90d561be9/scripts/sdk.mjs) · [Release checks](deployments/release.json)
 
 [Replay the audit](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [SDK calls](scripts/sdk.mjs) · [Public contract reads](evidence/public/bnb.json)
 
@@ -32,7 +24,9 @@ KYUMIN KIM is the solo builder of One Receipt, One Claim. I designed the use cas
 
 The browser illustrates local results with short, synthetic labels. It handles no private data. In the standalone experiment the official Privacy Pools v2 core SDK and EVM crypto service create two requests, derive note addresses and recompute Poseidon commitments. A pinned local issuer signs the domain, reference, asset, network, pool and complete request after reserving every slot. Ed25519 keys and note openings are ephemeral and never exported. A duplicate-only database misses the very first wrong claim.
 
-## Live proof compatibility is on hold
+## BNB verifier addresses and the local fork
+
+On a [local BNB fork](evidence/isolated/README.md) at block 141594982, both active verifiers accepted fresh proofs and rejected changed public inputs. The two earlier addresses failed those proof checks. This narrows the discrepancy below to a specific snapshot. The separate chain 97 trial uses an independent verifier. Neither experiment settles a private transfer on the public pool.
 
 Two independent BNB RPCs agreed on the vault configuration at finalized block 141400358. The vault referenced different deposit and 1×1 transaction verifier addresses and code hashes from those in the deployment guide. The proxy implementation and ppUSDT configuration matched. A third observation at an earlier block reproduced the discrepancy. The other historical read failed.
 
@@ -44,7 +38,7 @@ Run `npm run verify:records` for the offline regression checks. Run `npm run ver
 
 Run npm ci, npm run lint, npm test, npm run verify:case, npm run build and npm run preview. The verifier uses a fresh in-memory SQLite database and synthetic commitment set. It requires neither a wallet nor a network connection. npm run probe separately queries the official [BNB deployment](https://docs.privacypools.com/deployments/bnb), relayer and ASP and prints the public observation. Add `-- --record` to save a separate recheck. The browser never initiates this probe.
 
-The upstream [MIT SDK at 61fac03](https://github.com/0xbow-io/privacy-pools-v2-monorepo/tree/61fac03acd1fc306164ddc234f7fac4147d04493) is marked private on npm. To rebuild the tree-shaken modules run node scripts/bundle.mjs followed by the absolute path of that checkout. The script resolves EVM crypto imports to equivalent core exports. MIT notices are under vendor. No prover, circuit or BUSL contract is deployed. Public Sans and IBM Plex Mono are served locally under their included licenses.
+The upstream [MIT SDK at 61fac03](https://github.com/0xbow-io/privacy-pools-v2-monorepo/tree/61fac03acd1fc306164ddc234f7fac4147d04493) is marked private on npm. To rebuild the tree-shaken modules run node scripts/bundle.mjs followed by the absolute path of that checkout. The script resolves EVM crypto imports to equivalent core exports. MIT notices are under vendor. The browser SDK bundle contains no prover or BUSL pool deployment. Public Sans and IBM Plex Mono are served locally under their included licenses.
 
 ## Boundaries
 
@@ -58,7 +52,7 @@ Built by KYUMIN KIM with Codex. Demo software, no real funds. No actual BNB priv
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The [walkthrough manifest](deployments/walkthrough.json) lists the updated release files. The signed-out checks in the prior release record cover the preceding playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the current web release, check out this revision, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
 
 ## Run the v2 SDK on fresh browser data
 

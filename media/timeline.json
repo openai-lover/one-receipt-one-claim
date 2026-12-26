@@ -1,58 +1,12 @@
 {
   "title": "One Receipt, One Claim",
-  "duration": 135,
-  "actions": [
-    [
-      0.35,
-      "click",
-      "[data-run]"
-    ],
-    [
-      45,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      108,
-      "click",
-      "[data-close]"
-    ],
-    [
-      109,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      115,
-      "click",
-      "[data-split]"
-    ],
-    [
-      122,
-      "click",
-      "[data-restart]"
-    ],
-    [
-      122.4,
-      "click",
-      "[data-run]"
-    ]
-  ],
-  "thumb": 59,
-  "checks": [
-    2,
-    47,
-    53,
-    59,
-    65,
-    72,
-    134
-  ],
+  "duration": 113,
   "viewport": [
     1440,
     720
   ],
   "replayHz": 2,
+  "website": "one-receipt-one-claim-kyuminkim.vercel.app",
   "captions": [
     [
       0,
@@ -77,113 +31,180 @@
     [
       19,
       24,
-      "No duplicate check would catch this. The ledger is empty."
+      "Open Check BSC proofs to see all four decisions."
     ],
     [
       24,
-      27,
+      29,
+      "Our testnet contract has two fixed invoice assignments."
+    ],
+    [
+      29,
+      34,
+      "Click Verify with BSC to read the receipt and check both proofs."
+    ],
+    [
+      34,
+      39,
+      "Both proofs pass. Change either output commitment and the check fails."
+    ],
+    [
+      39,
+      44,
+      "Where did these proofs come from? We ran Privacy Pools version two."
+    ],
+    [
+      44,
+      49,
+      "Both transfers used test tokens on an isolated local chain."
+    ],
+    [
+      49,
+      54,
+      "The SDK found two encrypted notes for the matching requests."
+    ],
+    [
+      54,
+      58,
+      "The wrong requests found neither note."
+    ],
+    [
+      58,
+      64,
+      "The testnet only verifies proofs. We moved no funds through a public pool."
+    ],
+    [
+      64,
+      69,
+      "No duplicate check would catch this. The ledger is empty."
+    ],
+    [
+      69,
+      72,
       "The receipt stays available."
     ],
     [
-      27,
-      31,
+      72,
+      76,
       "Keep this receipt and change just the invoice."
     ],
     [
-      31,
-      34,
+      76,
+      79,
       "A matches. Record it once."
     ],
     [
-      34,
-      39,
+      79,
+      84,
       "Try it again. The count stays at one."
     ],
     [
-      39,
-      45,
+      84,
+      90,
       "B gets its own payment. Two invoices, two valid claims."
     ],
     [
-      45,
-      50,
+      90,
+      95,
       "How did we decide? Look at the two destination codes."
     ],
     [
-      50.12,
-      55.55,
+      95.12,
+      100.55,
       "The browser signs two practice requests and builds fresh test notes."
     ],
     [
-      55.82,
-      61.35,
+      100.82,
+      106,
       "Change one link in the membership proof. The check fails."
     ],
     [
-      61.62,
-      67.85,
-      "Two nodes confirmed the public pool root. Our notes stay local."
-    ],
-    [
-      70,
-      75,
-      "It calculated the commitment from the note and its value."
-    ],
-    [
-      75,
-      80,
-      "For this exercise we checked membership in a local test set."
-    ],
-    [
-      80,
-      86,
-      "On BNB Chain, we read the deployed pool and its asset settings."
-    ],
-    [
-      86,
-      91,
-      "That read does not establish a private transfer."
-    ],
-    [
-      91,
-      97,
-      "A live audit needs a disclosed note and a matching entry in the pool."
-    ],
-    [
-      97,
-      103,
-      "The reviewer can check one payment without asking for account history."
-    ],
-    [
-      103,
-      109,
-      "The signed request supplies the missing invoice context."
-    ],
-    [
-      109,
-      115,
-      "If the verifier goes offline, the claim waits."
-    ],
-    [
-      115,
-      122,
-      "Multiple notes go to review. Check their total before approval."
-    ],
-    [
-      122,
-      128,
-      "The pool establishes payment. The request identifies the invoice."
-    ],
-    [
-      128,
-      135,
+      106,
+      113,
       "Audit the first claim and watch the ledger stay at zero."
     ]
   ],
-  "website": "one-receipt-one-claim-kyuminkim.vercel.app",
+  "actions": [
+    [
+      0.35,
+      "click",
+      "[data-run]"
+    ],
+    [
+      18.8,
+      "click",
+      "[data-run]"
+    ],
+    [
+      72,
+      "click",
+      "[data-next]"
+    ],
+    [
+      79,
+      "click",
+      "[data-next]"
+    ],
+    [
+      84,
+      "click",
+      "[data-next]"
+    ],
+    [
+      106,
+      "click",
+      "[data-restart]"
+    ],
+    [
+      106.5,
+      "click",
+      "[data-run]"
+    ],
+    [
+      108.5,
+      "click",
+      "[data-next]"
+    ]
+  ],
+  "thumb": 42,
+  "checks": [
+    2,
+    12,
+    21,
+    25,
+    31,
+    38,
+    42,
+    53,
+    74,
+    82,
+    88,
+    98,
+    102,
+    112
+  ],
   "verification": [
-    49.75,
-    68,
+    19,
+    64,
+    "2 proofs passed · 2 changed outputs rejected"
+  ],
+  "sdk": [
+    94,
+    106,
     "One receipt, three attempts"
-  ]
+  ],
+  "cuts": {
+    "open": 19,
+    "saved": 20.5,
+    "rows": 24,
+    "verify": 29,
+    "pending": 30.5,
+    "result": 33.5,
+    "confirmed": 35,
+    "returning": 39,
+    "transfer": 44,
+    "sdk": 94,
+    "browser": 95,
+    "controls": 100.5
+  }
 }

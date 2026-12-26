@@ -16,3 +16,4 @@
 .experiment .scope{color:var(--muted);font-size:13px;margin:4px 0}
 @media(max-height:780px){.experiment h2{margin:10px 0}.experiment table{margin:10px 0}.experiment td,.experiment th{padding-block:9px}.experiment p{margin:8px 0}}
 @media(max-width:520px){.experiment .proof-readout,.experiment .public-read,.experiment .scope{font-size:12px}.experiment .proof-readout b{font-size:13px}.experiment .proof-readout div{padding:8px}}
+footer .watch{display:inline-block;font-weight:700;color:inherit;text-underline-offset:3px;margin-inline-start:12px}footer .watch:hover{text-decoration-thickness:2px}

@@ -1,10 +1,12 @@
-# PUBLISHED_UNCONFIRMED · One Receipt, One Claim
+# SUBMITTED · One Receipt, One Claim
 
-2026-12-25 UTC · Privacy Pools · KYUMIN KIM
+2026-12-26 UTC · Privacy Pools · KYUMIN KIM
 
-[Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420769433579791) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+[Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136672093987368997) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry. Final receipt remains unconfirmed. No duplicate submission was made.
+The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.
+
+HackQuest showed a successful submission at 2026-12-26T03:55:29.889Z. The dashboard listed One Receipt, One Claim alongside the eight earlier entries and offered the option to edit this submission. At 2026-12-26T03:55:42.883Z, reopening the same entry confirmed Privacy Pools in both track fields. The codebase, app, X post and video URLs all matched the saved values. Judging eligibility and awards remain unconfirmed.
 
 Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](evidence/public/protocol.md).
 
@@ -13,7 +15,7 @@ See [form fields](submission/form.en.md), [actual links](submission/links.json),
 ## Earlier development notes
 
 
-Updated 2026-12-25 at 10:44 UTC. The [public app](https://one-receipt-one-claim-kyuminkim.vercel.app/) is available. The required private BNB operation and final acceptance remain unverified. The announced deadline is 2027-01-15 at 23:59 UTC, or 2027-01-16 at 08:59 KST.
+Updated 2026-12-25 at 10:44 UTC. The [public app](https://one-receipt-one-claim-kyuminkim.vercel.app/) is available. The required private BNB operation remains unverified. The announced deadline is 2027-01-15 at 23:59 UTC, or 2027-01-16 at 08:59 KST.
 
 ## Confirmed work
 
@@ -24,6 +26,6 @@ Updated 2026-12-25 at 10:44 UTC. The [public app](https://one-receipt-one-claim-
 
 ## Resume
 
-Verify the current entry and account state before any public submission. Reproduce the laboratory run with `npm run verify:case`. Confirm a supported network, SDK, circuits, relayer, ASP and an authorized test account before an actual private operation. No live funds or transaction approvals are assumed. A real deposit or transfer, receipt discovery and finalized pool check were not performed. Keep note openings, keys and request mappings out of public evidence.
+Use the existing HackQuest entry for future edits. Reproduce the laboratory run with `npm run verify:case`. Confirm a supported network, SDK, circuits, relayer, ASP and an authorized test account before an actual private operation. No live funds or transaction approvals are assumed. A real deposit or transfer, receipt discovery and finalized pool check were not performed. Keep note openings, keys and request mappings out of public evidence.
 
-Review [requirements](submission/requirements.md), [entry copy](submission/form.en.md) and [X copy](submission/x.en.md) against the live fields. Confirm all four public URLs in a signed-out browser and record the official receipt only after acceptance. No submission confirmation is present.
+Review [requirements](submission/requirements.md), [entry copy](submission/form.en.md) and [X copy](submission/x.en.md) against the live fields. The submission confirmation and saved field checks are recorded above.

@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · PUBLISHED_UNCONFIRMED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-26 UTC
 
 Project — One Receipt, One Claim
 
@@ -12,13 +12,15 @@ Codebase URL — https://github.com/openai-lover/one-receipt-one-claim
 
 App website URL — https://one-receipt-one-claim-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136420769433579791
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136672093987368997
 
 Video pitch URL — https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Privacy Pools
 
-The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry. Final receipt remains unconfirmed. No duplicate submission was made.
+The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.
+
+HackQuest showed a successful submission at 2026-12-26T03:55:29.889Z. The dashboard listed One Receipt, One Claim alongside the eight earlier entries and offered the option to edit this submission. At 2026-12-26T03:55:42.883Z, reopening the same entry confirmed Privacy Pools in both track fields. The codebase, app, X post and video URLs all matched the saved values. Judging eligibility and awards remain unconfirmed.
 
 Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
 

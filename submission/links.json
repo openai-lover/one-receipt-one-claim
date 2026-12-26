@@ -1,9 +1,9 @@
 {
   "codebase": "https://github.com/openai-lover/one-receipt-one-claim",
   "app": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
-  "xPost": "https://x.com/bakincoin/status/2136420769433579791",
+  "xPost": "https://x.com/AlphaGgang/status/2136672093987368997",
   "video": "https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4",
   "event": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
-  "submissionStatus": "PUBLISHED_UNCONFIRMED",
-  "pendingProject": "https://www.hackquest.io/ko/projects/One-Receipt-One-Claim"
+  "submissionStatus": "SUBMITTED",
+  "project": "https://www.hackquest.io/ko/projects/One-Receipt-One-Claim"
 }

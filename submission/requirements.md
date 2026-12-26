@@ -1,8 +1,10 @@
-# Account check · PUBLISHED_UNCONFIRMED
+# Account check · SUBMITTED
 
-2026-12-25 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420769433579791) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+2026-12-26 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136672093987368997) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry. Final receipt remains unconfirmed. No duplicate submission was made.
+The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.
+
+HackQuest showed a successful submission at 2026-12-26T03:55:29.889Z. The dashboard listed One Receipt, One Claim alongside the eight earlier entries and offered the option to edit this submission. At 2026-12-26T03:55:42.883Z, reopening the same entry confirmed Privacy Pools in both track fields. The codebase, app, X post and video URLs all matched the saved values. Judging eligibility and awards remain unconfirmed.
 
 Three of four read-only BNB checks completed. Both providers agreed on the finalized block. Two active verifiers differed from the deployment table. Compatibility is on hold. No private operation was submitted. [Protocol evidence](../evidence/public/protocol.md).
 
@@ -12,11 +14,11 @@ Three of four read-only BNB checks completed. Both providers agreed on the final
 
 # Submission checks
 
-**Status — blocked on a private BNB operation.** The public site demonstrates a local claim audit. The recorded BNB observations establish deployment configuration only.
+**The required private BNB operation remains outstanding.** The public site demonstrates a local claim audit. The recorded BNB observations establish deployment configuration only.
 
 ## Published requirements
 
-The [HackQuest event and partner brief](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) and [BNB Chain deployment reference](https://docs.privacypools.com/deployments/bnb) were checked on 25 December 2026 at 10:43 UTC. The [BNB Chain event announcement](https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes) lists the submission window from 15 December 2026, 12:00 UTC through 15 January 2027, 23:59 UTC. The closing time is 16 January at 08:59 KST. Aim to finish a day earlier. Recheck updates and the account dashboard before filing.
+The [HackQuest event and partner brief](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) and [BNB Chain deployment reference](https://docs.privacypools.com/deployments/bnb) were checked on 25 December 2026 at 10:43 UTC. The [BNB Chain event announcement](https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes) lists the submission window from 15 December 2026, 12:00 UTC through 15 January 2027, 23:59 UTC. The closing time is 16 January at 08:59 KST.
 
 | Requirement | Evidence | Status |
 | --- | --- | --- |
@@ -32,7 +34,7 @@ The [v2 SDK source](https://github.com/0xbow-io/privacy-pools-v2-monorepo/tree/6
 
 ## Account and submission checks
 
-The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful-Web3-Hackathon-Project-Submissions) gives general guidance. Confirm the specific account's registration, project limits, selected team, solo participation from South Korea, original-work requirements, AI disclosure, licensing terms, any partner form, finalist attendance and reviewer access in the live event. Preserve any existing entry ID. There is no confirmed acceptance receipt for this project. The four public fields are tracked in [links.json](links.json). A missing field must remain empty until its destination is independently confirmed.
+The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful-Web3-Hackathon-Project-Submissions) gives general guidance. Confirm the specific account's registration, project limits, selected team, solo participation from South Korea, original-work requirements, AI disclosure, licensing terms, any partner form, finalist attendance and reviewer access in the live event. Preserve any existing entry ID. HackQuest confirmed this submission on 26 December 2026. The four public fields are tracked in [links.json](links.json). A missing field must remain empty until its destination is independently confirmed.
 
 ## Publication check
 

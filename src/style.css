@@ -15,7 +15,10 @@ main{min-height:calc(100svh - 90px);display:flex;flex-direction:column}
 h1{font-size:clamp(50px,5.65vw,82px);line-height:1.03;letter-spacing:-.035em;margin:0;font-weight:690;text-wrap:balance}
 p{color:var(--muted);line-height:1.55}
 .copy p{font-size:clamp(17px,1.5vw,21px);letter-spacing:-.025em;max-width:35ch;margin:23px 0 32px;text-wrap:pretty}
-.play button{font-size:17px}
+.play button{font-size:16px}
+.play [data-restart]{font-size:14px;color:var(--muted);padding-inline:7px}
+.play{gap:6px;flex-wrap:wrap}
+.play [data-next]{padding-inline:12px}
 button[data-run]{background:var(--blue);color:white;padding:18px 27px;border-radius:19px;box-shadow:0 7px 15px #2056ca25}
 button[data-run]:hover:not(:disabled){background:#123daa}
 .papers{display:block;width:100%;aspect-ratio:1.36;position:relative;font:500 min(1.15vw,14px) "IBM Plex Mono",monospace;isolation:isolate;color:var(--ink);padding:0}
@@ -35,12 +38,32 @@ button[data-run]:hover:not(:disabled){background:#123daa}
 #seal:not(:empty){display:inline-block;margin-top:10%;padding:.35em .55em;font-size:1.16em;border:2px solid;border-radius:6px;transform:rotate(-6deg);color:#dbfff2}
 body:not([data-step="-1"]) .bill,.papers:hover .bill{transform:translate(13%,6%) rotate(3deg)}
 body:not([data-step="-1"]) .slip,.papers:hover .slip{transform:translate(-13%,-5%) rotate(-3deg)}
-.wrong .bill,.waiting .bill,body[data-step="3"] .bill{background:linear-gradient(125deg,#b94336,#9e2f24)}
-.audit{justify-content:center;color:var(--muted);gap:4%;font-size:15px}
+.wrong .bill{background:linear-gradient(125deg,#be5511,#963610)}
+.waiting .bill{background:linear-gradient(125deg,#6d747e,#46556a)}
+body:not([data-step="-1"]) #expected{background:white;color:var(--ink);border-radius:5px;padding:2px 5px}
+body:not([data-step="-1"]) #slot{background:#dce9ff;padding:2px 5px;border-radius:5px}
+.wrong #seal:not(:empty){color:white}
+body.wrong #expected,body.wrong #slot{color:#89330e;background:#ffead8}
+body[data-step="3"] #slot,body[data-step="3"] #expected{color:var(--ink);background:#dce9ff}
+
+
+.audit{color:var(--muted);gap:7%;font-size:14px;margin:0 0 30px;line-height:1.4}
+.audit div{flex-direction:column;align-items:flex-start;gap:2px}
+.audit b{font-size:1.4em;font-variant-numeric:tabular-nums}
+.wrong #match{color:#9c4014}
+.waiting #exists,.waiting #match{color:var(--muted)}
+.register{display:flex;justify-content:space-between}
+.register b{display:block}
+#items:not(:empty){margin:10px 0}
+.copy p{max-width:37ch}
+body:not([data-step="-1"]) .copy p{margin:17px 0 21px}
+body:not([data-step="-1"]) h1{font-size:clamp(42px,5vw,68px)}
+
 .audit b{color:var(--ink)}
 .selected b{color:var(--signal)}
 .wrong .selected b,.waiting .selected b{color:#ab281b}
 body[data-step="-1"] .audit{display:none}
+[hidden]{display:none!important}
 footer{padding:20px 0 25px;gap:20px;color:var(--muted);font-size:14px}
 footer>span{margin-right:auto}
 summary{padding:12px 0}
@@ -70,13 +93,34 @@ h1{font-size:clamp(37px,10.6vw,52px);max-width:14ch;margin:auto}
 .play{justify-content:center}.play button{font-size:15px}
 footer{flex-wrap:wrap;justify-content:center;gap:0 14px;padding:12px 0;font-size:12px}
 footer>span{width:100%;text-align:center;margin:0}
-.audit{flex-wrap:wrap;gap:8px 16px;font-size:12px}
+.audit{justify-content:center;gap:6vw;font-size:12px;margin:0 0 16px}
+.audit div{align-items:center}
+body:not([data-step="-1"]) h1{font-size:clamp(31px,9.4vw,48px)}
+body:not([data-step="-1"]) .copy p{font-size:16px;margin:12px auto 16px;max-width:38ch}
+.play [data-run]{padding:15px 19px}
+.play [data-next]{padding:10px 6px}
+.play{gap:4px}
+footer summary,footer button{font-size:13px}
 .audit div{flex-direction:column;gap:3px}
 .tools{right:-18vw}
 dialog{padding:16px}
 }
 @media(max-width:550px){header strong{max-width:134px}header svg{flex:none;width:24px}nav button{white-space:nowrap;line-height:1.4}nav button span{display:none}header{gap:2px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:801px) and (max-width:1060px){
+ .copy{padding-left:0}
+ .audit{font-size:12px;gap:4%}
+ .play [data-run]{padding:14px 18px}
+ .play button{font-size:14px;padding-inline:7px}
+}
+@media(max-width:370px){
+ .play [data-run]{padding:13px 15px}
+ .play button,.play [data-restart],footer button,footer summary{font-size:13px}
+ .audit{font-size:11px;gap:5vw}
+ footer{padding:4px 0 8px}
+ .desk{gap:12px;padding:10px 0}
+body:not([data-step="-1"]) .copy p{font-size:15px;line-height:1.38;margin:10px auto 12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .experiment{width:min(720px,94vw)}.experiment small{display:block;line-height:38px}.experiment h2{margin:20px 0 12px;letter-spacing:-.03em}
 .experiment p{line-height:1.5}.experiment table{border-collapse:collapse;width:100%;margin:18px 0;text-align:left;font-size:15px}
 .experiment td,.experiment th{padding:13px 8px;border-bottom:1px solid #d4deef}.experiment th{font-size:13px;color:var(--muted)}
@@ -96,3 +140,53 @@ dialog{padding:16px}
 
 .tools{max-height:70svh;overflow:auto}
 @media(max-width:800px){footer{position:relative}details{position:static}.tools{right:50%;transform:translateX(50%);bottom:55px}}
+
+button,summary{-webkit-tap-highlight-color:transparent}
+button:active,summary:active{filter:brightness(.91)}
+dialog details summary{font-size:15px}
+dialog details p{font-size:14px;margin:0 0 14px}
+dialog{overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+
+/* The receipt is returned for B, held still for A and replaced only for B's payment. */
+@media (prefers-reduced-motion:no-preference){
+ body[data-step="1"].wrong .slip{animation:return-note .84s cubic-bezier(.32,.03,.26,1)}
+ body[data-step="1"].wrong #seal,body[data-step="3"] #seal{animation:deny .48s .32s both}
+ body[data-step="2"] #seal,body[data-step="4"] #seal{animation:approve .53s .36s both}
+ body[data-step="2"] .bill,body[data-step="4"] .bill{animation:turn-bill .55s cubic-bezier(.24,.78,.2,1)}
+ body[data-step="4"] .slip{animation:feed-note .54s cubic-bezier(.24,.76,.14,1)}
+ body[data-step="2"] #entries,body[data-step="4"] #entries{animation:post .5s .45s}
+ body[data-step="3"] .slip{animation:duplicate .58s ease-in-out}
+ .waiting .slip{animation:duplicate .5s ease-out}
+}
+@keyframes return-note{
+ 0%,100%{translate:0;rotate:0deg}
+ 36%{translate:22% -4%;rotate:8deg}
+ 63%{translate:-4% 2%;rotate:-4deg}
+ 80%{translate:2% -1%;rotate:1deg}
+}
+@keyframes turn-bill{
+ from{translate:3% -8%;rotate:y -35deg}
+ 70%{translate:0 1%;rotate:y 6deg}
+ to{translate:0;rotate:y 0deg}
+}
+@keyframes feed-note{
+ from{translate:2% -14%;rotate:5deg}
+ 72%{translate:0 2%;rotate:-2deg}
+ to{translate:0;rotate:0deg}
+}
+@keyframes approve{
+ from{opacity:0;scale:1.65;rotate:-8deg}
+ 34%{opacity:1;scale:.86;rotate:2deg}
+ 53%{scale:1.09;rotate:-1deg}
+ 75%{scale:.98}
+ to{scale:1;rotate:0deg}
+}
+@keyframes deny{
+ from{opacity:0;scale:1.46;rotate:9deg}
+ 38%{opacity:1;scale:.9;rotate:-2deg}
+ 64%{scale:1.05;rotate:1deg}
+ to{scale:1;rotate:0deg}
+}
+@keyframes post{50%{scale:1.35;color:#06724a}}
+@keyframes duplicate{22%,63%{translate:-3%}41%,78%{translate:3%}}

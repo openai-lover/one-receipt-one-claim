@@ -2,9 +2,10 @@
 
 ## Interactive edition
 
-Audit the receipt against the first invoice. The BSC proof check and the isolated SDK transfer are separate experiments.
+Match a receipt to two invoices for the same amount, then try using it again. The illustration, the read-only BSC proof checks and the isolated SDK transfer are separate. No public pool transfer is claimed.
 
 [Open the updated app](https://one-receipt-one-claim-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 
 [Try the demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
 

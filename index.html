@@ -4,24 +4,31 @@
 <nav><button data-verify-now aria-label="Run v2 SDK"><span>Run v2 </span>SDK</button><button data-claims aria-label="Check BSC proofs"><span>Check </span>BSC proofs</button></nav></header>
 <main>
 <section class="desk">
-<div class="copy" aria-live="polite">
+<div class="copy">
+<div aria-live="polite" aria-atomic="true">
 <h1 id="status"></h1><p id="reason"></p>
-<div class="play"><button data-run>Audit first claim</button><button data-next>Next step</button></div>
+<div class="audit">
+<div>Payment exists<b id="exists"></b></div>
+<div>Matches invoice<b id="match"></b></div>
+<div>Ledger entries<b id="entries"></b></div>
+</div></div>
+<div class="play">
+<button data-run>Audit first claim</button>
+<button data-next>Next step</button>
+<button data-restart>Restart</button>
 </div>
-<button class="papers" aria-label="Check the next receipt against its invoice">
+</div>
+<button class="papers" data-papers aria-label="Check the next receipt against its invoice">
 <span class="bill"><span>Invoice <b id="invoice-id"></b></span><strong>50.00</strong> ppUSDT<span class="line">Destination <b id="expected"></b></span><span id="seal"></span></span>
 <span class="slip"><svg viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M1 9Q12 0 22 9T43 9M1 17Q12 8 22 17T43 17M1 25Q12 16 22 25T43 25"/></svg>
 <span>Payment receipt</span><code id="receipt"></code>
 <strong>50.00</strong> ppUSDT<span class="line">Destination <code id="slot"></code></span>
 <span class="barcode"></span></span></button>
 </section>
-<section class="audit"><div class="invoice"><span>Invoice A</span><b></b></div>
-<div class="invoice"><span>Invoice B</span><b></b></div>
-<div>Ledger entries <b id="entries"></b></div><button data-restart>Restart</button></section>
-<footer><span>Privacy Pools v2 · Synthetic receipts. No funds move.</span>
-<button data-evidence>Evidence</button><details><summary>Audit tools</summary>
-<div class="tools"><div>Payment <b id="exists"></b> / Destination <b id="match"></b></div><div id="items" aria-label="Claim history"></div>
-<button data-fault>Disconnect verifier</button><button data-split>Split payment</button>
-<a href="https://github.com/openai-lover/one-receipt-one-claim" rel="noreferrer">Source and checks</a><a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">Watch the English demo</a></div></details></footer>
+<footer><span>Simulated receipts. No money moves.</span>
+<button data-evidence>Inspect evidence</button><details><summary>Try a different case</summary>
+<div class="tools"><div class="register"><div class="invoice">Invoice A <b></b></div><div class="invoice">Invoice B <b></b></div></div><div id="items" aria-label="Claim history"></div>
+<button data-exists-only>Check payment only</button><button data-fault>Disconnect verifier</button><button data-split>Split payment</button>
+<a href="https://github.com/openai-lover/one-receipt-one-claim" rel="noreferrer">Source and checks</a><a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">English demo of the earlier version</a></div></details></footer>
 </main>
-<dialog><button data-close>Close ✕</button><h2>What did we check?</h2><div id="proof"></div></dialog><script type="module" src="/src/main.ts"></script></body></html>
+<dialog aria-label="Audit evidence"><button data-close>Close ✕</button><h2>What was tested?</h2><div id="proof"></div></dialog><script type="module" src="/src/main.ts"></script></body></html>

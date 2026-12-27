@@ -6,8 +6,9 @@ import local from '../evidence/public/requests.json'
 import bnb from '../evidence/public/bnb.json'
 const el=(s:string)=>document.querySelector<HTMLElement>(s)!
 let step=-1,timer=0,playing=false,override='',end=0,remaining=0
-const times=[0,8,27,34,39]
-const reasons=['Submit the unused receipt to B. Does a matching amount settle it?','B asked for 9BC5. A duplicate check alone would accept this first claim.','Only the invoice changed. A requested D72A. The receipt was still available.','A repeat claim leaves the count at one.','B settles with its own receipt. The original mismatch cost neither invoice a claim.']
+const times=[0,2,7,12,17]
+const reasons=['Two invoices for 50 ppUSDT. Only one asks for the destination on this receipt.','Invoice B asks for 9BC5. The receipt says D72A. Nothing gets posted.','The same receipt matches A. The first rejection left it available.','Claiming the same receipt twice still gives us just one ledger entry.','B now has its own receipt. Two distinct payments, two ledger entries.']
+const titles=['Right amount, wrong invoice?','Wrong invoice.','Invoice A paid.','Already recorded.','Both invoices paid.']
 function draw(){
  const a=audit(step,override)
  el('#receipt').textContent=a.receipt.id
@@ -15,8 +16,14 @@ function draw(){
  el('#exists').textContent=a.exists
  el('#match').textContent=a.match
  el('#entries').textContent=String(a.entries)
- el('#status').textContent=step<0?'First submission':step===0?'Checking B':a.status
- el('#reason').textContent=override==='offline'?'No trusted payment record. The ledger stays empty.':override?'Combine unique outputs and review the total before approval.':reasons[Math.max(step,0)]
+ el('#status').textContent=override?a.status:step===0?'Checking B…':titles[Math.max(0,step)]
+ el('#invoice-id').textContent=a.invoice.id
+ el('#expected').textContent=a.invoice.slot
+ el('#seal').textContent=step<0?'':step===0?'Checking':step===3?'Duplicate':override?'On hold':a.status
+ document.body.dataset.step=String(step)
+ const papers=el('.papers')
+ papers.setAttribute('aria-label',a.receipt.id+' to '+a.receipt.slot+', invoice '+a.invoice.id+' requires '+a.invoice.slot+'. '+(step===4||override?'Restart':'Check next claim'))
+ el('#reason').textContent=step===0?'Compare the destination on the receipt with the one on invoice B.':override==='offline'?'No trusted payment record. The ledger stays empty.':override?'Combine unique outputs and review the total before approval.':reasons[Math.max(step,0)]
  document.body.className=override?'waiting':a.match==='Mismatch'?'wrong':''
  document.querySelectorAll<HTMLElement>('.invoice').forEach((x,i)=>{
  const id='AB'[i],active=step>=0&&a.invoice.id===id
@@ -25,6 +32,7 @@ function draw(){
  })
  el('#items').innerHTML=a.history.map(x=>'<span>'+x+'</span>').join('')
  el('[data-run]').textContent=step<0?'Audit first claim':playing?'Pause':override||step===4?'Replay':'Resume'
+ el('[data-next]').hidden=step<0||step===4||!!override
  el('[data-next]').toggleAttribute('disabled',step===4||!!override)
  el('[data-fault]').textContent=override==='offline'?'Restore verifier':'Disconnect verifier'
  el('[data-split]').textContent=override==='split'?'Single note':'Split payment'
@@ -38,6 +46,7 @@ function advance(s:number,play:boolean,reset=true){
 function pause(){remaining=Math.max(1,end-performance.now());advance(step,false,false)}
 el('[data-run]').onclick=()=>playing?pause():step<0||step===4||override?advance(0,true):advance(step,true,false)
 el('[data-next]').onclick=()=>advance(Math.min(4,step+1),false)
+el('.papers').onclick=()=>advance(step===4||override?-1:Math.max(1,step+1),false)
 el('[data-restart]').onclick=()=>advance(-1,false)
 for(const [sel,key]of [['[data-fault]','offline'],['[data-split]','split']])el(sel).onclick=()=>{
  const old=override;advance(1,false);override=old===key?'':key;draw()
@@ -85,3 +94,19 @@ repeat.onclick=experiment
 
 import {present} from './claims'
 el('[data-claims]').onclick=()=>{if(playing)pause();present()}
+
+
+const tools=document.querySelector('details')!
+function closeTools(){
+ tools.open=false
+ tools.querySelector('summary')!.focus({preventScroll:true})
+}
+tools.addEventListener('click',event=>{
+ if(event.target instanceof Element&&event.target.closest('button'))closeTools()
+})
+document.addEventListener('click',event=>{
+ if(tools.open&&event.target instanceof Node&&!tools.contains(event.target))tools.open=false
+})
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&tools.open)closeTools()
+})

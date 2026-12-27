@@ -1,12 +1,27 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>One Receipt, One Claim | Two proofs, four claims</title><meta name="description" content="Replay four invoice decisions and recheck two Privacy Pools v2 proofs on BSC testnet. Private transfers used an isolated test chain."><meta property="og:title" content="One Receipt, One Claim | Two proofs, four claims"><meta property="og:description" content="Replay four invoice decisions and recheck two Privacy Pools v2 proofs on BSC testnet. Private transfers used an isolated test chain."><meta property="og:image" content="https://one-receipt-one-claim-kyuminkim.vercel.app/thumbnail.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/receipt-icon.svg"></head><body>
-<header><div><strong><svg width="30" height="32" fill="none" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 27V2h20v24l-5-3-5 3-5-3Z" fill="#294bb1"/><path d="M10 30V7h19v23l-5-3-5 3-5-3Z" fill="#102558"/><path d="m14 17 4 4 7-9" stroke="#fff" stroke-width="2.5"/></svg> One Receipt, One Claim</strong><span>Privacy Pools v2</span><button data-evidence>Inspect evidence ↗</button></div></header>
-<main><div class="intro"><div><small>Illustration · Synthetic receipts</small><h1>Right payment, wrong invoice?</h1><p>Two invoices for 50 ppUSDT. An empty ledger. Check the destination before you post.</p></div><div class="launch"><button data-run>Audit first claim</button><button data-verify-now>Run v2 SDK ↗</button><button data-claims>Check BSC proofs</button></div></div>
-<section class="metrics" aria-live="polite"><div>Payment exists<b id="exists"></b></div><div>Matches invoice<b id="match"></b></div><div>Ledger entries<b id="entries"></b></div></section>
-<section class="desk"><article><small>Payment receipt</small><code id="receipt"></code><h2>50.00 <em>ppUSDT</em></h2><aside>Destination <code id="slot"></code></aside><div class="barcode"></div></article>
-<div class="bridge">⟶</div><div class="stack"><div class="invoice"><span>Invoice A<small>Destination D72A</small></span><code>50.00</code><b></b></div><div class="invoice"><span>Invoice B<small>Destination 9BC5</small></span><code>50.00</code><b></b></div></div></section>
-<section class="note"><strong id="status"></strong><p id="reason"></p></section>
-<div class="controls"><button data-next>Next step</button><button data-restart>Restart</button><button data-fault>Disconnect verifier</button><button data-split>Split payment</button></div>
-<div id="items" aria-label="Claim history"></div>
-<footer>Local replay · No funds move. The payment records are synthetic. <a href="https://github.com/openai-lover/one-receipt-one-claim" rel="noreferrer">Source and checks</a> <a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">Watch the English demo ↗</a></footer>
+<header>
+<strong><svg width="30" height="32" fill="none" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 27V2h20v24l-5-3-5 3-5-3Z" fill="#294bb1"/><path d="M10 30V7h19v23l-5-3-5 3-5-3Z" fill="#102558"/><path d="m14 17 4 4 7-9" stroke="#fff" stroke-width="2.5"/></svg> One Receipt, One Claim</strong>
+<nav><button data-verify-now aria-label="Run v2 SDK"><span>Run v2 </span>SDK</button><button data-claims aria-label="Check BSC proofs"><span>Check </span>BSC proofs</button></nav></header>
+<main>
+<section class="desk">
+<div class="copy" aria-live="polite">
+<h1 id="status"></h1><p id="reason"></p>
+<div class="play"><button data-run>Audit first claim</button><button data-next>Next step</button></div>
+</div>
+<button class="papers" aria-label="Check the next receipt against its invoice">
+<span class="bill"><span>Invoice <b id="invoice-id"></b></span><strong>50.00</strong> ppUSDT<span class="line">Destination <b id="expected"></b></span><span id="seal"></span></span>
+<span class="slip"><svg viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M1 9Q12 0 22 9T43 9M1 17Q12 8 22 17T43 17M1 25Q12 16 22 25T43 25"/></svg>
+<span>Payment receipt</span><code id="receipt"></code>
+<strong>50.00</strong> ppUSDT<span class="line">Destination <code id="slot"></code></span>
+<span class="barcode"></span></span></button>
+</section>
+<section class="audit"><div class="invoice"><span>Invoice A</span><b></b></div>
+<div class="invoice"><span>Invoice B</span><b></b></div>
+<div>Ledger entries <b id="entries"></b></div><button data-restart>Restart</button></section>
+<footer><span>Privacy Pools v2 · Synthetic receipts. No funds move.</span>
+<button data-evidence>Evidence</button><details><summary>Audit tools</summary>
+<div class="tools"><div>Payment <b id="exists"></b> / Destination <b id="match"></b></div><div id="items" aria-label="Claim history"></div>
+<button data-fault>Disconnect verifier</button><button data-split>Split payment</button>
+<a href="https://github.com/openai-lover/one-receipt-one-claim" rel="noreferrer">Source and checks</a><a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">Watch the English demo</a></div></details></footer>
 </main>
 <dialog><button data-close>Close ✕</button><h2>What did we check?</h2><div id="proof"></div></dialog><script type="module" src="/src/main.ts"></script></body></html>

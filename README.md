@@ -1,5 +1,11 @@
 # One Receipt, One Claim
 
+## Interactive edition
+
+Audit the receipt against the first invoice. The BSC proof check and the isolated SDK transfer are separate experiments.
+
+[Open the updated app](https://one-receipt-one-claim-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 [Try the demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
 
 ## New evidence · two proofs and four claims

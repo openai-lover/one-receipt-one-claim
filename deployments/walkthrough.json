@@ -1,25 +1,25 @@
 {
-  "previousRevision": "726a86e537933a89a3abb3a8f7484d4071e0ef5d",
-  "scope": "This patch serves the icon from the same origin as the app. The proof trial and English walkthrough are unchanged. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "ec0fc4c813622cf732b134984ad1308d330161e2",
+  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 17,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "0dd6a6fd07e564f502565f284b843ec399041680e9d830a57c415979e84e37c0",
+    "deployments/web.tar.gz": "4b569ff6f623e550d14679c89bb9571de6137e06cfe985978159247610df14e2",
     "media/pitch.mp4": "9eda5ae6e36f74422871c52e661e51de152cedaba7c117171f0aba095559cb51",
     "media/captions.en.srt": "e73dc08b85590255d61acf711c750e245a480a40cf1fdee88baa77ee754e66d9",
     "media/thumbnail.png": "d793e5f9ee97c6c6e634d898e99288d35ae92a87e3ca3d21c5aad28bfe797a75"
   },
   "assets": {
-    "assets/ccip-DxbwPo0F.js": "c8c20d0479fe0fbe671f8532558f86efce1aed001b8d84ea300c154abbb0d502",
-    "assets/experiment-CW4uJhO8.js": "de51d45a43337503014f1d5a5070abb33b7c7038e67d8a8b272dd84b7cb44f81",
+    "assets/ccip-CeI-2ibk.js": "9ec3e41408dfd6aa19440336e102cf4ec501c01514f938e00155d524b0a13e32",
+    "assets/experiment-8A6mwd26.js": "1464691f4ab8d3c23c36d2937d5eaa6a4449da45f6d3b1d2365d297431fac237",
     "assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
     "assets/ibm-plex-mono-latin-500-normal-DRBRHyJt.woff": "5a90daec44ba4c0fe4577115fcfcd480a4fee8c9f19945db8fca7d11217d9ce6",
-    "assets/index-CIWii1vG.css": "b3a481afdd347b009118991e7e4d6bcab12d245369f67bc37016976a7a022451",
-    "assets/index-nJKr9uxP.js": "1f881966141d14f4e938614e5c9e4eff08ba9cfeca18f3d27441cb28c3c0077d",
+    "assets/index-CnMeFw1y.css": "60c6d27869eae174375d413aa9f2d56353056aa4aa8fe19b309612d358ac1631",
+    "assets/index-th_bHYdL.js": "25e49da27247c20c20897e5250ca65188888962f8c387b1ae45a3bb262258218",
     "assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2": "3a00a32f0242b723dcea79935747d6d27dd93675d03ef23f470dfe274e79586a",
     "assets/public-sans-latin-wght-normal-DdeTHZLK.woff2": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
     "assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2": "94593e69fad0885b2b0b74cd18d036c7e9cd6051b2256ab281a20f5bc9ccb46f",
-    "index.html": "8d361a98da6277a234c1dfc962e4018dbf7d7ad05b598411718fcffbb9df446e",
+    "index.html": "106bfa72f8a5c1f04240702e6979f73a1058c4c434b1fbfbe7ddde73297efe5e",
     "plex-license.txt": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
     "public-sans-license.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
     "receipt-icon.svg": "e8c0c544e4b5ff659141ff1329f06ab379c5f9062b10cb11cc29cf0b84f4ae2b"
@@ -96,5 +96,15 @@
       "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof."
     },
     "scope": "Real-clock browser clicks. The BSC result requires the measured state and observed RPC reads. The second test creates fresh local SDK samples. Null cut times denote off-camera preparation. Framing, holds and transitions are edited."
+  },
+  "interfaceChecks": {
+    "environment": "Local production build in Chrome. Public read-only data where applicable.",
+    "viewportWidths": [
+      1440,
+      390,
+      320,
+      1024
+    ],
+    "checked": "First screen, example replay, and desktop verification. No horizontal page overflow observed."
   }
 }

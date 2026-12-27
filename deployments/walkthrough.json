@@ -1,13 +1,13 @@
 {
-  "previousRevision": "2d4cdb4875c502cb800b9b4a1eb146d7d1e99d79",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "ca0a51f003847da8696d7ba45eab1056ea8cc9ea",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 17,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "b6eba5440199604a2f12b20affaf4b9c58c773cce2f7b1b801fcd301bcf378ca",
-    "media/pitch.mp4": "9eda5ae6e36f74422871c52e661e51de152cedaba7c117171f0aba095559cb51",
-    "media/captions.en.srt": "e73dc08b85590255d61acf711c750e245a480a40cf1fdee88baa77ee754e66d9",
-    "media/thumbnail.png": "d793e5f9ee97c6c6e634d898e99288d35ae92a87e3ca3d21c5aad28bfe797a75"
+    "media/pitch.mp4": "95e213a92f1bc9bdd1083be4ebb73a51271a6792aa975abdbc9b746f4abea452",
+    "media/captions.en.srt": "0175495fc5bb20a58ca2159986ac8ba9e23a02d8dfab683964c82fc01e2b84aa",
+    "media/thumbnail.png": "33fbcf05c9962b152f114e7d477273fb1b5dcc0fa3292bbdbbfdf37a5f662a9d"
   },
   "assets": {
     "assets/ccip-73qxsVtY.js": "421fdde1f24dd6616763a3a0defec0ff519c613569054ec2137665be747eb0b4",
@@ -25,78 +25,12 @@
     "public-sans-license.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
     "receipt-icon.svg": "e8c0c544e4b5ff659141ff1329f06ab379c5f9062b10cb11cc29cf0b84f4ae2b"
   },
-  "duration": 113,
+  "duration": 135,
   "verification": {
-    "start": 19,
-    "end": 64,
-    "measuredClickMs": 563,
-    "text": "2 proofs passed · 2 changed outputs rejected. Block 150724790",
-    "second": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof.",
-    "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
-    "stampUTC": "2026-12-26T12:13:05.597Z",
-    "recorded": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\nRecorded events. Live check reads PublicNode.\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
-    "resultText": "Close ×\nPrivacy Pools v2 · Synthetic invoices\nTwo proofs. Four claims.\n\nA self-deployed BSC testnet contract checked the proofs against two preset invoice assignments.\n\nReceipt\tInvoice\tDecision\tLedger\nA\tB\tWrong invoice\t0\nA\tA\tApproved\t1\nA\tA\tAlready used\t1\nB\tB\tApproved\t2\n\nBSC 97 · Block 150721787 ↗\n\nVerify with BSC ↗\n2 proofs passed · 2 changed outputs rejected. Block 150724790\n\nTransfer test · Isolated chain 31337. The SDK found 2 encrypted notes for the right requests and 0 for the wrong ones. Local screening and test assets only.\n\nBNB fork at 141594982 · The active contracts accepted both proof types. The BSC testnet receipt validates proofs only. No public pool transfer.",
-    "calls": [
-      "eth_chainId",
-      "eth_getTransactionReceipt",
-      "eth_getBlockByNumber",
-      "eth_getCode",
-      "eth_call",
-      "eth_call",
-      "eth_call",
-      "eth_call",
-      "eth_call",
-      "eth_getBlockByNumber"
-    ],
-    "clicks": [
-      {
-        "at": null,
-        "selector": "[data-next]"
-      },
-      {
-        "at": null,
-        "selector": "[data-next]"
-      },
-      {
-        "at": 20.5,
-        "selector": "[data-claims]"
-      },
-      {
-        "at": 30.5,
-        "selector": "[data-live]"
-      },
-      {
-        "at": 64,
-        "selector": "[data-end]"
-      },
-      {
-        "at": null,
-        "selector": "[data-next]"
-      },
-      {
-        "at": null,
-        "selector": "[data-next]"
-      },
-      {
-        "at": null,
-        "selector": "[data-next]"
-      },
-      {
-        "at": 95,
-        "selector": "[data-verify-now]"
-      },
-      {
-        "at": 106,
-        "selector": "[data-verify-close]"
-      }
-    ],
-    "sdk": {
-      "start": 94,
-      "end": 106,
-      "measuredClickMs": 642,
-      "text": "One receipt, three attempts.\n\nTwo signed requests reserve 4 destinations. Each sample is worth 50 ppUSDT.\n\nCommitment\tInvoice\tDecision\tEntries\n0x173c14…d66c9\tB\tWrong invoice\t0\n0x173c14…d66c9\tA\tApproved\t1\n0x173c14…d66c9\tA\tReplay blocked\t1\n0x128f9c…5a9fa\tB\tApproved\t2\n2 signatures\nSwapped slots rejected\n2 local paths\nChanged sibling rejected\n\nBNB snapshot · Block 141,571,291 · Two nodes recognized the pool root and rejected the fixed test root.\n\nSDK · 282 ms · Synthetic notes. No live transfer or pool membership proof."
-    },
-    "scope": "Real-clock browser clicks. The BSC result requires the measured state and observed RPC reads. The second test creates fresh local SDK samples. Null cut times denote off-camera preparation. Framing, holds and transitions are edited."
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",

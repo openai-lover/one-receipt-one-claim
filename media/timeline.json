@@ -1,210 +1,115 @@
 {
   "title": "One Receipt, One Claim",
-  "duration": 113,
-  "viewport": [
-    1440,
-    720
+  "sponsor": "Privacy Pools",
+  "duration": 135,
+  "fps": 30,
+  "url": "https://one-receipt-one-claim-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "Equal amounts, different bills",
+      "evidence": "Synthetic receipts",
+      "caption": "Both invoices ask for fifty. Can a valid receipt fail on its very first use?"
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "Check the destination",
+      "evidence": "Synthetic receipts",
+      "caption": "Change only the bill. The receipt matches A, and the ledger records one payment."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "A second try",
+      "evidence": "Synthetic receipts",
+      "caption": "Present the same receipt again. It adds nothing. B needs its own payment."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "Two bills paid",
+      "evidence": "Synthetic receipts",
+      "caption": "Now B has a separate receipt. Two different destinations, two valid claims."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "What the seller learns",
+      "evidence": "Design goal",
+      "caption": "With Privacy Pools, a seller can check one payment without seeing other purchases."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "Who supplied the record?",
+      "evidence": "Missing record test",
+      "caption": "Remove the trusted record. Matching numbers alone cannot settle the bill."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "An easy mistake",
+      "evidence": "Comparison test",
+      "caption": "Checking only for payment would credit the wrong bill. Our check prevents it."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Two signed requests",
+      "evidence": "Local SDK test",
+      "caption": "The browser signs two practice requests and makes fresh notes with Privacy Pools."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "Changing one detail",
+      "evidence": "Local SDK test",
+      "caption": "Each request has its own destinations. Swapping them breaks the check."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "Four decisions",
+      "evidence": "Recorded testnet case",
+      "caption": "We assigned each bill a destination before checking the first claim."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "Change either output",
+      "evidence": "BSC testnet read",
+      "caption": "Both proofs pass. Change either output and the testnet verifier rejects it."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "Where funds moved",
+      "evidence": "Isolated test chain",
+      "caption": "We moved test assets on an isolated chain. The testnet checked proofs only."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "Finding the right note",
+      "evidence": "Local SDK test",
+      "caption": "A tag helps find a note. The software checks its contents against the request."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "What remains untested",
+      "evidence": "BNB chain snapshot",
+      "caption": "We inspected the public pool. We did not send a private payment through it."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Try the first claim",
+      "evidence": "Interactive demo",
+      "caption": "Choose Audit first claim. Watch the ledger stay empty until the destination matches."
+    }
   ],
-  "replayHz": 2,
-  "website": "one-receipt-one-claim-kyuminkim.vercel.app",
-  "captions": [
-    [
-      0,
-      6,
-      "Two invoices. Same amount. Can a valid receipt fail on its first use?"
-    ],
-    [
-      6,
-      9,
-      "This example is synthetic."
-    ],
-    [
-      9,
-      14,
-      "The payment exists in our test set. The amount matches."
-    ],
-    [
-      14,
-      19,
-      "But B asked for a different destination before payment."
-    ],
-    [
-      19,
-      24,
-      "Open Check BSC proofs to see all four decisions."
-    ],
-    [
-      24,
-      29,
-      "Our testnet contract has two fixed invoice assignments."
-    ],
-    [
-      29,
-      34,
-      "Click Verify with BSC to read the receipt and check both proofs."
-    ],
-    [
-      34,
-      39,
-      "Both proofs pass. Change either output commitment and the check fails."
-    ],
-    [
-      39,
-      44,
-      "Where did these proofs come from? We ran Privacy Pools version two."
-    ],
-    [
-      44,
-      49,
-      "Both transfers used test tokens on an isolated local chain."
-    ],
-    [
-      49,
-      54,
-      "The SDK found two encrypted notes for the matching requests."
-    ],
-    [
-      54,
-      58,
-      "The wrong requests found neither note."
-    ],
-    [
-      58,
-      64,
-      "The testnet only verifies proofs. We moved no funds through a public pool."
-    ],
-    [
-      64,
-      69,
-      "No duplicate check would catch this. The ledger is empty."
-    ],
-    [
-      69,
-      72,
-      "The receipt stays available."
-    ],
-    [
-      72,
-      76,
-      "Keep this receipt and change just the invoice."
-    ],
-    [
-      76,
-      79,
-      "A matches. Record it once."
-    ],
-    [
-      79,
-      84,
-      "Try it again. The count stays at one."
-    ],
-    [
-      84,
-      90,
-      "B gets its own payment. Two invoices, two valid claims."
-    ],
-    [
-      90,
-      95,
-      "How did we decide? Look at the two destination codes."
-    ],
-    [
-      95.12,
-      100.55,
-      "The browser signs two practice requests and builds fresh test notes."
-    ],
-    [
-      100.82,
-      106,
-      "Change one link in the membership proof. The check fails."
-    ],
-    [
-      106,
-      113,
-      "Audit the first claim and watch the ledger stay at zero."
-    ]
-  ],
-  "actions": [
-    [
-      0.35,
-      "click",
-      "[data-run]"
-    ],
-    [
-      18.8,
-      "click",
-      "[data-run]"
-    ],
-    [
-      72,
-      "click",
-      "[data-next]"
-    ],
-    [
-      79,
-      "click",
-      "[data-next]"
-    ],
-    [
-      84,
-      "click",
-      "[data-next]"
-    ],
-    [
-      106,
-      "click",
-      "[data-restart]"
-    ],
-    [
-      106.5,
-      "click",
-      "[data-run]"
-    ],
-    [
-      108.5,
-      "click",
-      "[data-next]"
-    ]
-  ],
-  "thumb": 42,
-  "checks": [
-    2,
-    12,
-    21,
-    25,
-    31,
-    38,
-    42,
-    53,
-    74,
-    82,
-    88,
-    98,
-    102,
-    112
-  ],
-  "verification": [
-    19,
-    64,
-    "2 proofs passed · 2 changed outputs rejected"
-  ],
-  "sdk": [
-    94,
-    106,
-    "One receipt, three attempts"
-  ],
-  "cuts": {
-    "open": 19,
-    "saved": 20.5,
-    "rows": 24,
-    "verify": 29,
-    "pending": 30.5,
-    "result": 33.5,
-    "confirmed": 35,
-    "returning": 39,
-    "transfer": 44,
-    "sdk": 94,
-    "browser": 95,
-    "controls": 100.5
-  }
+  "action": "Audit first claim"
 }

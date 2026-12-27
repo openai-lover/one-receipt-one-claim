@@ -28,11 +28,11 @@ The public statements use synthetic inputs. A real reviewer who receives a note 
 
 ## Submission history
 
-The original receipt predates the new video. Its address is unchanged. The X link points to the existing submission until a new post is verified.
+On 27 December 2026, HackQuest confirmed the update to the existing entry. Reopening the submission showed the new X link alongside the original repository, app and video URLs. Both track selections remained intact. The video URL serves the new English walkthrough.
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · SUBMITTED · 2026-12-26 UTC
+BNB Privacy Hackathon · SUBMITTED · Updated 2026-12-27 UTC
 
 Project — One Receipt, One Claim
 
@@ -42,7 +42,7 @@ Codebase URL — https://github.com/openai-lover/one-receipt-one-claim
 
 App website URL — https://one-receipt-one-claim-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136672093987368997
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2137124322481434667
 
 Video pitch URL — https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4
 

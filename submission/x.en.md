@@ -1,6 +1,10 @@
-A valid receipt. The wrong invoice.
+# One Receipt, One Claim · X
 
-One Receipt, One Claim ran two Privacy Pools v2 transfers on an isolated chain. BSC testnet checked proofs only. Wrong claim, correction, replay, new claim. The tally went 0, 1, 1, 2.
+## [Introduction](https://x.com/AlphaGgang/status/2137177802650919191)
+
+The amount matches. The receipt is valid. It still fails on the wrong bill.
+
+One Receipt, One Claim tested Privacy Pools v2 transfers on an isolated chain. BSC testnet checked proofs only.
 
 https://one-receipt-one-claim-kyuminkim.vercel.app/
 https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4

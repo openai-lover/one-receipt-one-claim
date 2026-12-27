@@ -1,5 +1,17 @@
 # SUBMITTED · One Receipt, One Claim
 
+## Interactive walkthrough
+
+Select Audit first claim, then Check BSC proofs and Verify with BSC.
+
+The Privacy Pools v2 SDK completed two transfers on an isolated chain. A BSC testnet contract verified both proofs and rejected two altered outputs. Four claims left 0, 1, 1 and 2 approvals. The assignments were preset. The public BNB pool did not process a private transfer.
+
+[Project](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English video](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137177802650919191) · [Submission records](submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](submission/judge.en.md) for this edition.
+
 Check BSC proofs opens four BSC testnet claim decisions. Verify with BSC rechecks two v2 proofs, then changes one output per proof. The SDK transfers and note discovery ran in an isolated devnet. The independent public contract verifies synthetic proof statements. It does not transfer public pool funds.
 
 [Try the demo](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)

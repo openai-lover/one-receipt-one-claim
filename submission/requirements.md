@@ -1,10 +1,22 @@
 # One Receipt, One Claim · submission and evidence
 
+## Interactive walkthrough
+
+Select Audit first claim, then Check BSC proofs and Verify with BSC.
+
+The Privacy Pools v2 SDK completed two transfers on an isolated chain. A BSC testnet contract verified both proofs and rejected two altered outputs. Four claims left 0, 1, 1 and 2 approvals. The assignments were preset. The public BNB pool did not process a private transfer.
+
+[Project](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [English video](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137177802650919191) · [Submission records](../submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](../submission/judge.en.md) for this edition.
+
 ## Submission receipt · SUBMITTED
 
 The 27 December update changed the X field only. The same submission reopened with the new post, both track selections and the other three links intact. Award eligibility remains subject to review.
 
-2026-12-27 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2137124322481434667) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+2026-12-27 UTC · [Website](https://one-receipt-one-claim-kyuminkim.vercel.app/) · [Pitch](https://one-receipt-one-claim-kyuminkim.vercel.app/pitch.mp4) · X introduction listed above · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 The [project profile](https://www.hackquest.io/ko/projects/One-Receipt-One-Claim) is public. On 25 December 2026 at 12:36 UTC, the submission dialog reported failure. The profile and project picker subsequently indicated submission. The reopened form matched both Privacy Pools track selections and all four URLs. At 16:14 UTC the [event gallery](https://www.hackquest.io/ko/hackathons/BNB-Privacy-Hackathon) listed the project under the Privacy Pools filter. At 16:15 UTC the account dashboard still lacked its event entry.
 
